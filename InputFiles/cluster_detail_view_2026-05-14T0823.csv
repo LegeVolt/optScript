@@ -1,0 +1,3780 @@
+Cluster ID,Excluded,Subscription ID,SM Account,SM Account ID,SFDC Account,SFDC Account ID,csp,Cluster Region,RAM/Flash,Multi AZ,Current Storage GB,New Storage GB,Current Infra List,New Infra List,"# of DBs","# of Infra Changes",Current Infra Cost,New Infra Cost,Monthly Potential Saving ($)
+44152,No,2878003,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,14382,4794,"r7i.16xlarge X 9
+","r7i.16xlarge X 3
+",1.0,1.0,28697.76,9565.92,-19131.839999999997
+21332,No,1849575,TeamApt,1569925,Moniepoint,001N1000005KW0rIAG,GCP,europe-west1,RAM,No,19913,12771,"c4-standard-8 X 2
+c4-highmem-48 X 1
+c3-highmem-44 X 5
+c3-highmem-8 X 1
+c3d-highmem-60 X 4
+n2-highmem-64 X 2
+","c4-highmem-48 X 11
+",40.0,1.0,33825.57,27668.85,-6156.720000000001
+49926,No,2988459,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,Yes,2383,450,"m7i.12xlarge X 4
+m7i.large X 1
+","c8g.4xlarge X 5
+",3.0,1.0,7509.42,1576.2,-5933.22
+28204,No,2198787,British Airways/IAG (Main Account),533752,British Airways,0013z00002LaC36AAF,AWS,eu-west-1,RAM,Yes,8005,6407,"r7i.24xlarge X 2
+r6i.16xlarge X 1
+r7i.16xlarge X 1
+m5.large X 1
+","m7g.large X 1
+r8g.16xlarge X 4
+",1.0,1.0,17205.66,12385.55,-4820.110000000001
+37392,No,2649786,Clearstreet Prod,2307752,Clear Street,0013z00002oO7UQAA0,AWS,us-east-1,Flash,Yes,17733,8532,"m6i.large X 1
+i4i.16xlarge X 1
+i4i.4xlarge X 5
+","i4i.2xlarge X 9
+",1.0,1.0,9089.96,4507.02,-4582.939999999999
+46509,No,2924022,Payu Payments Pvt ltd,2539604,PAYU PAYMENTS PRIVATE LIMITED,0013z00002MFSb6AAH,AWS,ap-south-1,Flash,Yes,39955,31967,"m6i.large X 1
+i4i.8xlarge X 10
+","i4i.8xlarge X 8
+m7i.large X 1
+",1.0,1.0,22813.23,18269.02,-4544.209999999999
+22661,No,1921033,Groww,2723235,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south2,RAM,Yes,1715,603,"c4-standard-144 X 1
+c4-standard-2 X 2
+","c4-highmem-24 X 1
+c4-standard-2 X 2
+",5.0,1.0,5551.88,1335.26,-4216.62
+43720,No,2868312,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,2397,395,"r7i.8xlarge X 3
+","r7i.2xlarge X 2
+m7i.large X 1
+",1.0,1.0,4782.96,874.58,-3908.38
+48622,No,2963273,Samuel Rios,2327281,Cactus Gaming,001N100000Ns4hLIAR,AWS,eu-central-1,RAM,Yes,3535,2397,"r7i.4xlarge X 3
+r7i.2xlarge X 2
+r7i.8xlarge X 2
+m7i.xlarge X 3
+r7i.xlarge X 3
+","r8g.8xlarge X 3
+",28.0,1.0,8684.43,4979.88,-3704.55
+36365,No,2585087,Samuel Rios,2327281,Cactus Gaming,001N100000Ns4hLIAR,AWS,eu-central-1,RAM,Yes,4400,3211,"r7i.4xlarge X 1
+m6i.large X 1
+r7i.8xlarge X 5
+","m7g.large X 1
+r8g.16xlarge X 2
+",67.0,1.0,10336.66,6711.23,-3625.4300000000003
+49640,No,2983405,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,Yes,2730,1950,"r7i.4xlarge X 7
+","r8g.4xlarge X 5
+",10.0,1.0,5580.12,2411.35,-3168.77
+49306,No,2976865,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,Yes,2730,2090,"m6in.8xlarge X 7
+","m6in.4xlarge X 11
+",81.0,2.0,11861.71,9319.97,-2541.74
+15332,No,1521253,Evergent Technologies-Inc.,1238728,Evergent,001N100000EF3ARIA1,AWS,ap-south-1,RAM,Yes,3386,3597,"r7i.2xlarge X 1
+r7i.16xlarge X 2
+","r8g.12xlarge X 3
+",1.0,1.0,6775.86,4340.4,-2435.46
+24948,No,2044024,Project 932484044324,1242102,Moonactive,001D00000248M6WIAU,GCP,europe-west1,RAM,Yes,3267,1563,"n2-standard-2 X 1
+c3-highmem-22 X 2
+c3-highmem-8 X 4
+n2-highmem-8 X 4
+","c4-standard-2 X 1
+c4-highmem-32 X 2
+",1.0,1.0,5803.88,3431.68,-2372.2000000000003
+34816,No,2482504,TeamApt,1569925,Moniepoint,001N1000005KW0rIAG,GCP,europe-west2,RAM,No,2161,769,"c4-standard-2 X 1
+c3d-highmem-60 X 1
+c4-standard-24 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",8.0,1.0,4124.0,1816.19,-2307.81
+13861,No,1425227,Ulta Beauty Inc. - DSP Stress,2684690,Ulta Beauty,0013z00002LZaqGAAT,GCP,us-central1,RAM,No,822,87,"c4-standard-24 X 3
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,2.0,2597.79,359.36,-2238.43
+45010,No,2897056,Payu Payments Pvt ltd,2539604,PAYU PAYMENTS PRIVATE LIMITED,0013z00002MFSb6AAH,AWS,ap-south-1,Flash,Yes,19970,15991,"i4i.8xlarge X 5
+","i4i.8xlarge X 4
+m7i.large X 1
+",1.0,1.0,11369.75,9173.22,-2196.5300000000007
+37091,No,2633119,Clearstreet Dev,2192398,Clear Street,0013z00002oO7UQAA0,AWS,us-east-1,RAM,Yes,4111,3597,"r7i.4xlarge X 5
+m6i.large X 1
+r7i.2xlarge X 2
+r7i.8xlarge X 2
+r7i.xlarge X 1
+m7i.xlarge X 2
+","r8g.12xlarge X 3
+",38.0,2.0,8283.89,6192.63,-2091.2599999999993
+16245,No,1579615,Thor,837881,"Snocko Technologies Co., Ltd.",0013z00002OrFieAAF,AWS,ap-southeast-1,RAM,Yes,570,395,"c6i.8xlarge X 3
+","m7i.4xlarge X 2
+m7i.large X 1
+",3.0,1.0,3433.92,1563.66,-1870.26
+57791,No,3175842,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,221,195,"c7i.xlarge X 17
+","r7i.xlarge X 2
+m7i.large X 1
+",23.0,1.0,2215.27,459.9,-1755.37
+49639,No,2983402,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,Yes,1575,795,"m6i.large X 1
+r7i.4xlarge X 4
+","m8g.8xlarge X 2
+m7g.large X 1
+",3.0,1.0,3262.37,1541.34,-1721.03
+39628,No,2730779,Samuel Rios,2327281,Cactus Gaming,001N100000Ns4hLIAR,AWS,eu-central-1,RAM,Yes,2144,1710,"m6i.large X 1
+r7i.2xlarge X 11
+m7i.xlarge X 1
+","r8g.2xlarge X 9
+",55.0,1.0,5386.57,3734.91,-1651.6599999999999
+10054,No,1200710,Groww,2723235,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,16119,11625,"c4-highmem-48 X 2
+c3-highmem-22 X 1
+c4-standard-2 X 1
+c3d-highmem-60 X 7
+","c4-highmem-48 X 10
+c4-standard-2 X 1
+",51.0,1.0,25465.12,23835.97,-1629.1499999999978
+49318,No,2977245,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,Yes,327,395,"m6i.large X 1
+c7i.xlarge X 12
+m7i.xlarge X 4
+","r8g.2xlarge X 2
+m7g.large X 1
+",25.0,1.0,2411.95,836.37,-1575.58
+27866,No,2185959,Pat,1449893,Cordial,001D000002GTJEqIAP,AWS,us-east-1,RAM,No,1555,775,"m7i.4xlarge X 4
+r7i.4xlarge X 2
+m6i.large X 1
+","m7i.4xlarge X 4
+m7i.large X 1
+",9.0,1.0,3970.02,2428.26,-1541.7599999999998
+23228,No,1948789,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,3211,2427,"m6i.large X 1
+r7i.16xlarge X 2
+","r7i.24xlarge X 1
+m7i.large X 2
+",1.0,1.0,6451.01,4937.8,-1513.21
+59993,No,3227793,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,eu-west-2,RAM,Yes,428,395,"c7i.xlarge X 11
+r7i.xlarge X 3
+m7i.large X 1
+","r7i.2xlarge X 2
+m7i.large X 1
+",22.0,1.0,2468.85,992.62,-1476.23
+28714,No,2219668,Network18,1927464,Network 18 Group,001D0000028agDWIAY,GCP,asia-south1,RAM,Yes,1615,1131,"c4-highmem-8 X 2
+c3d-highmem-4 X 5
+c3-standard-4 X 1
+c4-highmem-4 X 6
+c4-highcpu-8 X 3
+","c4-highmem-16 X 3
+",12.0,1.0,3838.55,2376.24,-1462.3100000000004
+48497,No,2961381,FourKites,1024866,Fourkites,0013z00002RUdrIAAT,AWS,us-east-1,RAM,Yes,778,270,"c8g.xlarge X 3
+r8g.2xlarge X 3
+m7g.large X 1
+m8g.xlarge X 4
+","r8g.xlarge X 3
+",15.0,1.0,1965.21,516.06,-1449.15
+54630,No,3103080,Groww,2723235,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,2217,1885,"c4-highmem-16 X 2
+c4-highmem-24 X 2
+c4-highcpu-4 X 2
+c4-highmem-4 X 2
+c4-highcpu-8 X 3
+","c4-highmem-16 X 5
+",6.0,1.0,5389.88,3960.4,-1429.48
+31007,No,2311669,Busbud Inc,1332772,Busbud,0013z00002QNUotAAH,GCP,southamerica-east1,RAM,No,831,552,"c4-highmem-8 X 2
+c3-standard-8 X 4
+c4-standard-2 X 1
+","c4-highmem-8 X 3
+",8.0,1.0,3189.93,1812.57,-1377.36
+60176,No,3232120,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,ca-central-1,RAM,Yes,428,395,"c7i.xlarge X 11
+r7i.xlarge X 3
+m7i.large X 1
+","r7i.2xlarge X 2
+m7i.large X 1
+",22.0,1.0,2284.94,928.24,-1356.7
+60349,No,3236080,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,eu-central-1,RAM,Yes,1263,1170,"r7i.4xlarge X 2
+m7i.xlarge X 12
+m7i.large X 1
+","r7i.4xlarge X 3
+",22.0,2.0,4067.75,2796.18,-1271.5700000000002
+53420,No,3066655,Muthu,2417200,JoyRide Philippines,001N100000PvmHgIAJ,AWS,ap-northeast-1,RAM,Yes,1601,1330,"r7i.4xlarge X 4
+m6i.large X 1
+c7i.xlarge X 2
+","r8g.2xlarge X 7
+",3.0,1.0,4146.82,2904.93,-1241.8899999999999
+22502,No,1911308,Webmaster,1583058,Manash Lifestyle Private Limited (Purplle),0013z00002NPwwRAAT,GCP,asia-south1,RAM,Yes,3532,3111,"c4-highmem-8 X 3
+c4-highmem-24 X 5
+c4-standard-2 X 1
+c4-highcpu-4 X 1
+c4-highmem-4 X 1
+","c4-standard-2 X 1
+c4-highmem-32 X 4
+",45.0,1.0,7529.49,6410.21,-1119.2799999999997
+49307,No,2976868,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,Yes,402,395,"m6i.large X 1
+c7i.xlarge X 6
+m7i.xlarge X 1
+r7i.xlarge X 3
+","r8g.2xlarge X 2
+m7g.large X 1
+",47.0,2.0,1608.29,524.82,-1083.4699999999998
+23408,No,1960507,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,795,270,"r7i.4xlarge X 2
+m6i.large X 1
+","r7i.xlarge X 3
+",3.0,1.0,1668.05,597.87,-1070.1799999999998
+58997,No,3203561,Tata Communications,2633207,SOLUTIONS INFINI TECHNOLOGIES(INDIA) PRIVATE LIMITED,001N100000XV4sNIAT,AWS,ap-south-1,RAM,Yes,273,270,"m6i.large X 1
+c7i.4xlarge X 2
+m7i.xlarge X 2
+","r8g.xlarge X 3
+",3.0,1.0,1425.83,361.71,-1064.12
+38009,No,2679471,RxSense,2246577,RxSense,0013z00002XGT9LAAX,AWS,us-east-1,RAM,Yes,1710,1170,"r8g.2xlarge X 9
+","r8g.4xlarge X 3
+",35.0,3.0,3096.27,2064.21,-1032.06
+48056,No,2953279,Project 276630251,1373063,Apna,0013z00002ebbrBAAQ,GCP,asia-south1,RAM,Yes,481,383,"c3-standard-4 X 2
+c4-standard-4 X 4
+c4-standard-2 X 1
+c4-highcpu-4 X 4
+c4-highmem-4 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",12.0,1.0,1893.09,865.65,-1027.44
+48501,No,2961392,FourKites,1024866,Fourkites,0013z00002RUdrIAAT,AWS,us-east-1,RAM,Yes,1785,1613,"r7i.4xlarge X 2
+m6i.large X 1
+c7i.xlarge X 1
+r7i.2xlarge X 4
+r7i.xlarge X 2
+m7i.xlarge X 1
+","r8g.8xlarge X 2
+m7g.large X 1
+",21.0,1.0,3824.42,2811.85,-1012.5700000000002
+29618,No,2251432,Magnus,1812512,Karla ApS,0013z000030O6bvAAC,GCP,europe-west3,RAM,Yes,2661,1719,"c4-standard-2 X 1
+c4-highmem-32 X 1
+c3d-highmem-60 X 1
+","c4-highmem-24 X 3
+",5.0,1.0,5044.6,4043.31,-1001.2900000000004
+41181,No,2795898,SINGCOLOR .Inc,1668651,SINGCOLOR .Inc,0013z00002uvIUpAAM,GCP,asia-northeast1,RAM,No,945,603,"c4-highmem-8 X 3
+c4-highmem-16 X 1
+c3-highcpu-4 X 1
+","c4-highmem-24 X 1
+c4-standard-2 X 2
+",6.0,1.0,2603.98,1648.35,-955.6300000000001
+61108,No,3251738,SH+ Nonprod,2833013,TELUS,0013z00002LaFdPAAV,AWS,ca-central-1,RAM,Yes,479,195,"c8g.xlarge X 2
+r8g.xlarge X 4
+m7g.large X 1
+m8g.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",2.0,2.0,1366.13,443.23,-922.9000000000001
+54255,No,3091969,Muthu,2417200,JoyRide Philippines,001N100000PvmHgIAJ,AWS,ap-southeast-1,RAM,Yes,421,39,"m6i.large X 1
+c7i.xlarge X 2
+r7i.2xlarge X 2
+","c8g.xlarge X 3
+",4.0,2.0,1320.12,401.37,-918.7499999999999
+17747,No,1674057,Chris,1381449,Vonage,0013z00002LZbHIAA1,AWS,eu-central-1,RAM,Yes,555,395,"m6i.large X 1
+m6i.2xlarge X 3
+r7i.xlarge X 3
+","r8g.2xlarge X 2
+m7g.large X 1
+",4.0,1.0,1790.41,901.37,-889.0400000000001
+27533,No,2166554,British Airways/IAG (Main Account),533752,British Airways,0013z00002LaC36AAF,AWS,eu-west-1,RAM,Yes,795,395,"m6i.large X 1
+r6i.4xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,1724.99,836.37,-888.62
+43875,No,2871817,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,570,120,"r7i.2xlarge X 3
+","r7i.xlarge X 1
+m7i.large X 2
+",1.0,1.0,1195.74,354.13,-841.61
+37354,No,2647742,Skillz Production,2268847,Skillz,0013z00002Lcs2aAAB,AWS,us-east-1,RAM,Yes,1537,1113,"r4.4xlarge X 2
+r7i.4xlarge X 2
+m6i.large X 1
+","r4.4xlarge X 3
+",17.0,1.0,3168.78,2330.16,-838.6200000000003
+33468,No,2417927,Project 65032463974,1514813,Zeotap,0013z00002TLwZoAAL,GCP,europe-west1,RAM,No,1137,769,"c4-highmem-8 X 2
+c4-highmem-16 X 2
+c4-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",8.0,2.0,2593.22,1754.78,-838.4399999999998
+17602,No,1665067,Chris,1381449,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,555,395,"m6i.large X 1
+m6i.2xlarge X 3
+r7i.xlarge X 3
+","r8g.2xlarge X 2
+m7g.large X 1
+",4.0,1.0,1663.88,836.37,-827.5100000000001
+32613,No,2385667,ubuy,2105101,UBUY WEB DEVELOPMENT AND MANAGEMENT W.L.L,001N100000AeDnDIAV,AWS,eu-west-1,RAM,No,795,420,"m6i.large X 1
+r6i.4xlarge X 2
+","r8g.4xlarge X 1
+m7g.large X 2
+",6.0,1.0,1724.99,902.81,-822.1800000000001
+54079,No,3086438,WRSTBND,1619419,WRSTBND,0013z00002uNGSKAA4,AWS,us-west-2,RAM,Yes,223,195,"m6i.large X 1
+c7i.xlarge X 4
+m7i.xlarge X 4
+","r8g.xlarge X 2
+m7g.large X 1
+",11.0,1.0,1180.0,403.61,-776.39
+37393,No,2649789,Clearstreet Prod,2307752,Clear Street,0013z00002oO7UQAA0,AWS,us-east-1,RAM,Yes,2435,2397,"r7i.4xlarge X 5
+r7i.2xlarge X 2
+r7i.xlarge X 1
+m7i.large X 1
+","r8g.8xlarge X 3
+",29.0,2.0,4902.53,4128.42,-774.1099999999997
+43395,No,2860803,Payu Payments Pvt ltd,2539604,PAYU PAYMENTS PRIVATE LIMITED,0013z00002MFSb6AAH,AWS,ap-south-1,Flash,Yes,1911,478,"m6i.large X 1
+i4i.2xlarge X 2
+","i4i.xlarge X 1
+m7i.large X 2
+",2.0,1.0,1211.07,438.81,-772.26
+46018,No,2915623,Zapier,601810,Zapier,0013z00002Lcu1EAAR,AWS,us-west-2,RAM,Yes,795,395,"r7i.4xlarge X 2
+m6i.large X 1
+","r7i.2xlarge X 2
+m7i.large X 1
+",5.0,1.0,1615.34,846.22,-769.1199999999999
+41563,No,2813921,Astrotalk,2493564,AstroTalk,0013z00002izqYFAAY,AWS,ap-south-1,RAM,No,273,395,"c7i.xlarge X 6
+m7i.xlarge X 5
+","m8g.4xlarge X 2
+m7g.large X 1
+",11.0,1.0,1556.01,791.94,-764.0699999999999
+26027,No,2093113,WRSTBND,1619419,WRSTBND,0013z00002uNGSKAA4,AWS,us-east-2,RAM,Yes,223,195,"m6i.large X 1
+c7i.xlarge X 2
+m7i.xlarge X 4
+c6i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",11.0,1.0,1167.58,403.61,-763.9699999999999
+43945,No,2873951,Simpplr,2456934,Simpplr India,0013z00002edNr5AAE,AWS,us-west-2,RAM,Yes,795,795,"r8gn.4xlarge X 2
+m7g.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,2187.37,1435.71,-751.6599999999999
+57764,No,3175211,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,119,93,"m6i.large X 1
+c7i.xlarge X 8
+","m7i.xlarge X 2
+m7i.large X 1
+",9.0,1.0,1112.56,367.92,-744.6399999999999
+58076,No,3181699,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-west-2,RAM,Yes,119,93,"m6i.large X 1
+c7i.xlarge X 8
+","m7i.xlarge X 2
+m7i.large X 1
+",9.0,1.0,1112.56,367.92,-744.6399999999999
+19873,No,1777096,Jeffrey,1426292,VersioPAY LLC,0013z00002la0i7AAA,AWS,us-east-1,RAM,Yes,1050,795,"r8g.4xlarge X 2
+m8g.2xlarge X 3
+","r8g.4xlarge X 2
+m7g.large X 1
+",7.0,1.0,2162.44,1435.71,-726.73
+18133,No,1699239,Upstox,1427724,Upstox,0013z00002droBgAAI,AWS,ap-south-1,RAM,Yes,375,450,"r7i.xlarge X 2
+c6i.2xlarge X 5
+","m8g.2xlarge X 5
+",16.0,1.0,1639.58,936.75,-702.8299999999999
+56492,No,3147204,Tata1mg,2335799,TATA 1MG,0013z00002LXtRuAAL,AWS,ap-south-1,RAM,No,169,195,"c7i.xlarge X 4
+m7i.xlarge X 3
+","r8g.xlarge X 2
+m7g.large X 1
+",26.0,1.0,985.73,283.7,-702.03
+55563,No,3124432,Dhiwise Private Limited,2793194,dhiwise,001Tl00000aXgaoIAC,AWS,ap-south-1,RAM,No,829,829,"m6i.large X 2
+r7i.8xlarge X 1
+","r8g.8xlarge X 1
+m7g.large X 2
+",3.0,1.0,1741.78,1049.65,-692.1299999999999
+23580,No,1969895,Vivek,1647685,Bidgely Inc,0013z00002siO2vAAE,AWS,us-east-1,RAM,No,2397,1950,"r8g.8xlarge X 3
+","r8g.4xlarge X 5
+",2.0,2.0,4128.42,3440.35,-688.0700000000002
+23345,No,1957162,Srinivasa,1397849,Henry Schein,0013z00002LZXPaAAP,AWS,us-east-1,RAM,Yes,1993,1613,"r8g.8xlarge X 2
+r8g.2xlarge X 2
+m7g.large X 1
+","r8g.8xlarge X 2
+m7g.large X 1
+",8.0,1.0,3499.91,2811.85,-688.06
+43465,No,2862454,Oscilar Inc.,2305211,Oscilar,001N100000JP1afIAD,AWS,us-east-2,RAM,Yes,3193,3211,"r7i.12xlarge X 2
+r7i.4xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+r8g.16xlarge X 2
+",8.0,1.0,6251.14,5564.13,-687.0100000000002
+28377,No,2206319,Zee5,1777330,Zee Entertainment Enterprises Limited,0013z00002LaXSRAA3,GCP,asia-south1,RAM,Yes,1359,920,"c4-highmem-4 X 2
+c3-highmem-8 X 1
+n2-highmem-8 X 4
+","c4-highmem-8 X 5
+",8.0,1.0,2636.27,1980.2,-656.0699999999999
+47262,No,2937541,JunGroup,2417307,Jun Group,001D000002AQ9XqIAL,AWS,us-east-1,RAM,Yes,371,252,"c4.8xlarge X 2
+m7i.large X 1
+","c4.4xlarge X 3
+",12.0,2.0,2396.44,1743.24,-653.2
+50698,No,3004311,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,No,195,117,"m6i.large X 1
+c7i.4xlarge X 2
+","c8g.2xlarge X 3
+",1.0,1.0,1116.17,472.86,-643.3100000000001
+55582,No,3124799,Payu Payments Pvt ltd,2539604,PAYU PAYMENTS PRIVATE LIMITED,0013z00002MFSb6AAH,AWS,ap-south-1,RAM,Yes,395,93,"m6i.large X 1
+r7i.2xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,870.89,229.9,-640.99
+54440,No,3097770,QCommerce Staging,2785231,Delivery Hero SE,0013z00002LaIjNAAV,AWS,us-east-1,RAM,No,1330,1170,"r7i.4xlarge X 1
+r7i.2xlarge X 4
+r7i.xlarge X 2
+","r8g.4xlarge X 3
+",8.0,1.0,2704.23,2064.21,-640.02
+46019,No,2915625,Zapier,601810,Zapier,0013z00002Lcu1EAAR,AWS,us-west-2,Flash,Yes,1941,911,"m6i.large X 3
+i4i.2xlarge X 2
+","i4i.xlarge X 2
+m7i.large X 1
+",1.0,1.0,1211.8,574.36,-637.4399999999999
+47307,No,2938505,PubNub Inc,317017,PubNub Inc.,001D0000026EdavIAC,AWS,eu-central-1,RAM,Yes,195,195,"c7i.2xlarge X 5
+","m7i.xlarge X 5
+",1.0,1.0,1487.0,881.45,-605.55
+60439,No,3237789,BRISKEN Cloud Services LLC,1766014,BRISKEN Cloud Services LLC,0013z00002yUK39AAG,AWS,us-east-1,RAM,Yes,401,270,"r8g.xlarge X 2
+m7g.large X 2
+m8g.xlarge X 5
+","r8g.xlarge X 3
+",13.0,1.0,1118.43,516.06,-602.3700000000001
+55716,No,3128821,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,119,117,"m6i.large X 1
+c7i.xlarge X 5
+m7i.xlarge X 1
+","m8g.xlarge X 3
+",12.0,1.0,880.11,281.01,-599.1
+55634,No,3126668,Candescent,2671390,Candescent,001N100000KAGkjIAH,GCP,us-west2,RAM,Yes,1281,920,"c3-highmem-4 X 1
+c3-standard-4 X 2
+n2-highmem-16 X 1
+n2-standard-16 X 1
+n2-highmem-4 X 1
+c3-highmem-8 X 1
+","c4-highmem-8 X 5
+",11.0,1.0,2880.21,2286.6,-593.6100000000001
+52033,No,3029997,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,Yes,770,795,"r7i.4xlarge X 1
+r7i.2xlarge X 2
+","r8g.4xlarge X 2
+m7g.large X 1
+",2.0,1.0,1594.32,1007.1,-587.2199999999999
+27140,No,2145509,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,eu-central-1,RAM,Yes,395,93,"m6i.large X 1
+r6i.2xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,971.63,385.41,-586.22
+27129,No,2145048,Ads-tech,875103,AMB Games,0013z00002QPwxkAAD,AWS,ap-southeast-1,RAM,Yes,395,450,"c8g.8xlarge X 2
+m7g.large X 1
+","m8g.2xlarge X 5
+",8.0,1.0,2215.18,1638.1,-577.0799999999999
+27946,No,2190720,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,ap-southeast-1,RAM,Yes,395,93,"m6i.large X 1
+r6i.2xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,975.28,402.08,-573.2
+32785,No,2392319,anghami,2162809,Anghami,0013z00002k8skNAAQ,AWS,eu-west-1,RAM,No,2397,2397,"r7i.8xlarge X 3
+","r8g.8xlarge X 3
+",2.0,1.0,5187.66,4619.67,-567.9899999999998
+53563,No,3071185,Bithumb-Redis-Non-Prod,2694618,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,91,117,"c7i.xlarge X 7
+","m8g.xlarge X 3
+",11.0,1.0,1030.19,483.3,-546.8900000000001
+31009,No,2311671,Busbud Inc,1332772,Busbud,0013z00002QNUotAAH,GCP,europe-west3,RAM,No,857,552,"c4-highmem-8 X 2
+c4-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 3
+",11.0,1.0,1894.08,1347.78,-546.3
+27141,No,2145510,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,395,93,"m6i.large X 1
+r6i.2xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,901.55,358.55,-543.0
+22866,No,1931876,Project 276630251,1373063,Apna,0013z00002ebbrBAAQ,GCP,asia-south1,RAM,Yes,989,720,"n2-highmem-16 X 2
+c4-standard-2 X 1
+","n2-highmem-8 X 3
+",20.0,1.0,1911.77,1378.65,-533.1199999999999
+41239,No,2798705,Yong Su-Meng,2493323,123rf,0013z00002nEgXQAA0,AWS,us-west-2,Flash,Yes,3807,3136,"i7i.2xlarge X 4
+m7i.large X 1
+","i4i.xlarge X 7
+",2.0,1.0,2278.18,1752.73,-525.4499999999998
+43215,No,2856493,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,450,195,"r7i.xlarge X 5
+","r7i.xlarge X 2
+m7i.large X 1
+",3.0,1.0,996.45,476.0,-520.45
+48623,No,2963305,Samuel Rios,2327281,Cactus Gaming,001N100000Ns4hLIAR,AWS,eu-central-1,RAM,Yes,984,950,"r7i.2xlarge X 3
+r7i.xlarge X 4
+m7i.xlarge X 1
+m7i.large X 1
+","r8g.2xlarge X 5
+",19.0,2.0,2594.61,2074.95,-519.6600000000003
+47940,No,2950800,FEI Systems,2248672,FEi Systems,0013z00002Lcjy8AAB,AWS,us-east-1,RAM,Yes,171,195,"c7i.2xlarge X 1
+c7i.xlarge X 9
+m7i.large X 1
+","c8g.4xlarge X 2
+m7g.large X 1
+",108.0,2.0,1506.98,991.17,-515.8100000000001
+15907,No,1559205,Project 824996079768,1289462,COLOPL,0013z00002OroXnAAJ,GCP,asia-northeast1,RAM,Yes,709,563,"c4-highmem-8 X 2
+n4-standard-2 X 1
+c3-highcpu-22 X 2
+","c4-standard-24 X 2
+n4-standard-2 X 1
+",7.0,2.0,2817.25,2309.21,-508.03999999999996
+20848,No,1827802,Project 524804089811,1487532,Glance Digital Experience Private Limited,0013z00002WPLbEAAX,GCP,us-central1,RAM,No,279,183,"c4-standard-16 X 1
+c4-highcpu-16 X 1
+c4-standard-2 X 1
+","c4-standard-8 X 2
+c4-standard-2 X 1
+",3.0,1.0,1144.75,648.0,-496.75
+61085,No,3251380,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-west-2,RAM,Yes,93,93,"c7i.xlarge X 6
+m7i.large X 1
+","m7i.xlarge X 2
+m7i.large X 1
+",7.0,1.0,855.44,367.92,-487.52000000000004
+27948,No,2190725,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,us-west-2,RAM,Yes,395,93,"m6i.large X 1
+r6i.2xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,805.92,321.67,-484.24999999999994
+57720,No,3174012,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+c7i.xlarge X 6
+","m7i.xlarge X 2
+m7i.large X 1
+",9.0,1.0,851.94,367.92,-484.02000000000004
+57780,No,3175576,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+c7i.xlarge X 6
+","m7i.xlarge X 2
+m7i.large X 1
+",8.0,1.0,851.94,367.92,-484.02000000000004
+58066,No,3181453,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-west-2,RAM,Yes,93,93,"m6i.large X 1
+c7i.xlarge X 6
+","m7i.xlarge X 2
+m7i.large X 1
+",8.0,1.0,851.94,367.92,-484.02000000000004
+57728,No,3174272,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+c7i.xlarge X 6
+","m7i.xlarge X 2
+m7i.large X 1
+",8.0,1.0,851.94,367.92,-484.02000000000004
+58025,No,3180859,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-west-2,RAM,Yes,93,93,"m6i.large X 1
+c7i.xlarge X 6
+","m7i.xlarge X 2
+m7i.large X 1
+",9.0,1.0,851.94,367.92,-484.02000000000004
+60165,No,3231902,eOcean Technologies,2270630,E-OCEAN PRIVATE LIMITED,0013z00002oyqtwAAA,GCP,asia-southeast1,RAM,Yes,885,769,"c4-standard-2 X 1
+c4-highmem-4 X 10
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",6.0,1.0,2435.35,1965.75,-469.5999999999999
+36306,No,2581364,LBCT,2315914,LONG BEACH CONTAINER TERMINAL INC.,001N1000009zBEOIA2,GCP,us-west2,RAM,No,1029,603,"n2-standard-2 X 2
+n2-highmem-32 X 1
+","c4-highmem-24 X 1
+c4-standard-2 X 2
+",1.0,1.0,2008.52,1541.91,-466.6099999999999
+52740,No,3047546,Tata1mg,2335799,TATA 1MG,0013z00002LXtRuAAL,AWS,ap-south-1,RAM,No,293,120,"m6i.large X 1
+r7i.2xlarge X 1
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",3.0,2.0,671.6,205.69,-465.91
+37049,No,2629557,Skillz Production,2268847,Skillz,0013z00002Lcs2aAAB,AWS,us-east-1,RAM,Yes,748,543,"m6i.large X 1
+r4.2xlarge X 3
+r7i.2xlarge X 1
+","r4.2xlarge X 3
+",21.0,1.0,1621.48,1165.08,-456.4000000000001
+26169,No,2100725,redis-api-telco-main-dev,1828435,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,222,120,"m7i.xlarge X 3
+m7i.large X 1
+r6i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",12.0,1.0,779.97,325.35,-454.62
+19243,No,1758271,Pat,1449893,Cordial,001D000002GTJEqIAP,AWS,us-west-2,RAM,No,1609,1170,"m6i.large X 1
+c6in.8xlarge X 2
+c5n.18xlarge X 2
+","c6in.16xlarge X 3
+",12.0,1.0,8395.58,7947.06,-448.5199999999995
+37867,No,2674530,AutoZone Inc.,2313230,"AutoZone Parts, Inc.",0013z00002LZWTAAA5,GCP,us-central1,RAM,No,292,261,"c3-highmem-4 X 2
+c3-highcpu-4 X 1
+c4-highcpu-4 X 4
+","c4-highmem-4 X 3
+",65.0,1.0,1007.39,571.02,-436.37
+44638,No,2888486,yassir-redis-cloud,2574788,YASSIR,0013z00002kxFguAAE,GCP,europe-west1,RAM,Yes,141,93,"c4-standard-2 X 3
+c4-highcpu-4 X 2
+c4-highcpu-8 X 2
+","c4-standard-2 X 1
+c4-highcpu-8 X 2
+",4.0,1.0,1054.1,624.86,-429.2399999999999
+35810,No,2549427,Invoca,2183364,Invoca,0013z00002LcubtAAB,AWS,us-east-1,Flash,Yes,8532,7599,"i4i.2xlarge X 9
+","i4i.2xlarge X 8
+m7i.large X 1
+",1.0,1.0,4507.02,4079.82,-427.2000000000003
+19661,No,1766804,Project 932484044324,1242102,Moonactive,001D00000248M6WIAU,GCP,europe-west1,RAM,Yes,489,189,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,919.52,497.1,-422.41999999999996
+10915,No,1252622,Guardio Ltd,1363416,Guardio ltd,0013z00002kW2vGAAS,GCP,us-central1,RAM,Yes,2032,1563,"c4-highmem-8 X 1
+c3-highmem-4 X 2
+n1-highmem-32 X 2
+","c4-standard-2 X 1
+c4-highmem-32 X 2
+",4.0,1.0,3531.54,3116.16,-415.3800000000001
+23277,No,1951329,Frontier,1669670,Frontier Communications,0013z00002LZbRjAAL,AWS,us-east-1,RAM,Yes,395,117,"r6i.2xlarge X 2
+m5.large X 1
+","m8g.xlarge X 3
+",5.0,1.0,805.92,393.15,-412.77
+59474,No,3216115,Clearstreet Dev,2192398,Clear Street,0013z00002oO7UQAA0,AWS,us-east-2,RAM,Yes,93,117,"c7i.xlarge X 5
+m7i.large X 2
+","m8g.xlarge X 3
+",37.0,2.0,798.71,393.15,-405.56000000000006
+19828,No,1775542,FTMO,1482855,FTMO,0013z00002nDxLRAA0,GCP,europe-west3,RAM,Yes,349,252,"c3-standard-4 X 1
+c4-standard-4 X 1
+c3-standard-8 X 2
+c4-standard-2 X 1
+c4-highcpu-4 X 2
+","c4-standard-8 X 3
+",67.0,1.0,1415.43,1021.89,-393.5400000000001
+31879,No,2357181,Aoc Redis Prod,1692869,IBM,0013z00002LZXPfAAP,AWS,eu-west-1,RAM,Yes,1613,1613,"m6i.large X 1
+r7i.8xlarge X 2
+","r8g.8xlarge X 2
+m7g.large X 1
+",1.0,1.0,3536.55,3146.21,-390.34000000000015
+49398,No,2978616,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,Yes,1613,1613,"m6i.large X 1
+r7i.8xlarge X 2
+","r8g.8xlarge X 2
+m7g.large X 1
+",2.0,1.0,3536.55,3146.21,-390.34000000000015
+34685,No,2476345,RedisPMTeam,761977,Redis Labs (Testdummy) - DO NOT USE!!!,0013z00002KMdEUAA1,GCP,us-central1,RAM,Yes,489,189,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,836.31,451.4,-384.90999999999997
+26383,No,2112824,hsl-aws-redis-uat,1481520,HDFC Securities Ltd,0013z00002MFSZhAAP,AWS,ap-south-1,RAM,Yes,220,195,"c7i.xlarge X 1
+r7i.xlarge X 1
+m7i.xlarge X 3
+","m7g.large X 1
+m8g.2xlarge X 2
+",8.0,1.0,794.09,417.26,-376.83000000000004
+60818,No,3245800,Scotiabank,2829637,Scotiabank,0013z00002LaFdAAAV,GCP,northamerica-northeast2,RAM,Yes,114,108,"c4-standard-4 X 1
+c4-highcpu-4 X 4
+n4-standard-2 X 2
+","c4-standard-4 X 3
+",5.0,2.0,851.7,476.76,-374.94000000000005
+48798,No,2966640,Astrotalk,2493564,AstroTalk,0013z00002izqYFAAY,AWS,ap-south-1,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 4
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,594.97,229.9,-365.07000000000005
+47072,No,2934641,Asurion - GCP,1825861,Asurion,0013z00002LZWT8AAP,GCP,us-east4,RAM,Yes,79,33,"c3-highcpu-4 X 4
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",3.0,1.0,576.59,212.16,-364.43000000000006
+35232,No,2512253,YuppTV,2270503,YuppTV,0013z00002LcvpCAAR,AWS,ap-south-1,RAM,Yes,145,195,"m6i.xlarge X 2
+m6i.large X 1
+m7i.xlarge X 1
+c6i.xlarge X 1
+","r8g.xlarge X 2
+m7g.large X 1
+",4.0,1.0,647.58,283.7,-363.88000000000005
+34643,No,2472942,BuildASign,1533261,BuildASign.com,0013z00002LZaZVAA1,AWS,us-east-1,RAM,Yes,145,93,"c7i.xlarge X 4
+m7i.xlarge X 2
+m7i.large X 1
+","c8g.2xlarge X 2
+m7g.large X 1
+",13.0,1.0,889.16,525.37,-363.78999999999996
+42924,No,2850920,Enphase Energy Inc,2052357,Enphase Energy,0013z00002lZEkMAAW,AWS,us-east-1,RAM,Yes,91,93,"c7i.xlarge X 4
+m7i.xlarge X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",38.0,1.0,668.41,321.67,-346.73999999999995
+41696,No,2818626,RxSense,2246577,RxSense,0013z00002XGT9LAAX,AWS,us-east-1,RAM,No,395,195,"r8g.2xlarge X 2
+m7g.large X 1
+","r8g.xlarge X 2
+m7g.large X 1
+",14.0,2.0,747.63,403.61,-344.02
+60223,No,3233259,SH+ Nonprod,2833013,TELUS,0013z00002LaFdPAAV,AWS,ca-central-1,RAM,Yes,197,195,"m7g.large X 3
+m8g.xlarge X 4
+","r8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,783.65,443.23,-340.41999999999996
+28712,No,2219649,Network18,1927464,Network 18 Group,001D0000028agDWIAY,GCP,asia-south1,RAM,Yes,399,261,"c4-standard-2 X 1
+n2-highmem-4 X 3
+n2-standard-4 X 1
+","c4-highmem-4 X 3
+",17.0,1.0,933.2,594.06,-339.1400000000001
+51553,No,3020769,bwell,2538302,bwell,0013z00002i18hGAAQ,AWS,us-east-1,RAM,Yes,91,117,"m6i.large X 3
+c7i.xlarge X 4
+","m8g.xlarge X 3
+",31.0,1.0,731.48,393.15,-338.33000000000004
+36873,No,2614736,smartlead.ai,1966473,smartlead.ai,001N1000006ELaeIAG,AWS,ap-southeast-2,RAM,Yes,570,395,"r8g.2xlarge X 3
+","r8g.2xlarge X 2
+m7g.large X 1
+",12.0,2.0,1236.9,899.06,-337.84000000000015
+18456,No,1725075,Upstox,1427724,Upstox,0013z00002droBgAAI,AWS,ap-south-1,RAM,Yes,93,39,"m6i.large X 1
+c6i.2xlarge X 2
+","c8g.xlarge X 3
+",7.0,1.0,570.13,236.43,-333.7
+51521,No,3020107,lumahealth,898866,Luma Health,0013z00002S9j2yAAB,AWS,us-west-2,RAM,No,221,195,"c8g.xlarge X 8
+m8g.xlarge X 3
+","c8g.4xlarge X 2
+m7g.large X 1
+",12.0,3.0,1324.75,991.17,-333.58000000000004
+51253,No,3014247,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,Yes,117,93,"m6i.large X 1
+c7i.xlarge X 2
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,685.79,358.55,-327.23999999999995
+41507,No,2810432,vivenu,858599,MCAST,0013z00002QPxUHAA1,GCP,europe-west3,RAM,Yes,463,261,"c3-highmem-4 X 4
+c4-standard-2 X 1
+","c4-highmem-4 X 3
+",7.0,1.0,995.54,673.89,-321.65
+51163,No,3012513,Saurabh,2704594,Delta Exchange,001N100000DucMaIAJ,AWS,ap-northeast-1,RAM,No,221,195,"m6i.large X 2
+c7i.xlarge X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",2.0,1.0,811.11,491.94,-319.17
+36727,No,2605569,Jarir Bookstore,1707790,Jarir,0013z00002rxN7nAAE,AWS,eu-central-1,RAM,Yes,195,117,"m6i.large X 1
+m7i.2xlarge X 2
+","m8g.xlarge X 3
+",7.0,1.0,789.13,471.03,-318.1
+31030,No,2312948,Busbud Inc,1332772,Busbud,0013z00002QNUotAAH,GCP,us-east4,RAM,No,920,769,"c4-highmem-8 X 5
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",23.0,1.0,1903.4,1593.44,-309.96000000000004
+38037,No,2680483,AutoZone Inc.,2313230,"AutoZone Parts, Inc.",0013z00002LZWTAAA5,GCP,us-east4,RAM,Yes,552,383,"c4-highmem-8 X 3
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",24.0,2.0,1142.04,832.08,-309.9599999999999
+50701,No,3004320,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,No,117,117,"c7i.2xlarge X 3
+","c8g.2xlarge X 3
+",1.0,1.0,781.83,472.86,-308.97
+57540,No,3170062,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,No,117,117,"c7i.2xlarge X 3
+","c8g.2xlarge X 3
+",1.0,2.0,781.83,472.86,-308.97
+46964,No,2932575,AUI,1203445,AUI,0013z00002gCHDHAA4,GCP,us-east4,RAM,Yes,71,33,"c3-highcpu-4 X 2
+c4-standard-2 X 2
+c4-highcpu-4 X 1
+","c4-standard-2 X 3
+",18.0,2.0,514.01,212.16,-301.85
+35129,No,2503869,FetLife,2263337,FetLife,0013z00002nlaC3AAI,GCP,us-west1,RAM,No,239,87,"c3-standard-8 X 2
+c4-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,2.0,659.5,359.36,-300.14
+30809,No,2300516,Project 932484044324,1242102,Moonactive,001D00000248M6WIAU,GCP,europe-west1,RAM,Yes,201,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+n1-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,695.02,395.72,-299.29999999999995
+59464,No,3215703,AUI,1203445,AUI,0013z00002gCHDHAA4,GCP,europe-west3,RAM,Yes,63,37,"c4-standard-2 X 3
+c4-highcpu-4 X 2
+","c4-standard-2 X 3
+",15.0,1.0,543.48,250.38,-293.1
+49401,No,2978650,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,sa-east-1,RAM,Yes,795,795,"r7i.4xlarge X 2
+m6i.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,2576.75,2284.73,-292.02
+25269,No,2061760,Jago,1757921,PT Bank Jago Tbk,0013z00002WiWz9AAF,GCP,asia-southeast2,RAM,Yes,928,769,"c4-highmem-8 X 1
+c4-highmem-4 X 2
+n2-standard-4 X 2
+n2-highmem-8 X 2
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",18.0,1.0,2434.46,2142.96,-291.5
+23181,No,1946628,Plato Inc.,1620369,Plato Team,0013z00002m5g3AAAQ,AWS,us-west-2,RAM,Yes,2397,2397,"r6i.8xlarge X 3
+","r8g.8xlarge X 3
+",31.0,1.0,4415.04,4128.42,-286.6199999999999
+31648,No,2347595,Enphase Energy Inc,2052357,Enphase Energy,0013z00002lZEkMAAW,AWS,us-east-1,RAM,Yes,1730,1613,"r8g.4xlarge X 2
+r8g.2xlarge X 5
+","r8g.8xlarge X 2
+m7g.large X 1
+",35.0,2.0,3096.29,2811.85,-284.44000000000005
+23461,No,1964949,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,239,111,"n2-standard-8 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+n2-standard-4 X 2
+",2.0,1.0,638.21,354.36,-283.85
+23462,No,1964950,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,239,127,"n2-standard-8 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+n2-standard-4 X 2
+",2.0,1.0,638.21,354.36,-283.85
+53564,No,3071187,Bithumb-Redis-Non-Prod,2694618,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,67,93,"c7i.xlarge X 4
+m7i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",11.0,1.0,679.13,395.42,-283.71
+23465,No,1964976,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,No,239,127,"c4-standard-2 X 1
+n2-standard-4 X 4
+","c4-standard-2 X 1
+n2-standard-4 X 2
+",9.0,1.0,638.0,354.36,-283.64
+55635,No,3126669,Candescent,2671390,Candescent,001N100000KAGkjIAH,GCP,us-west2,RAM,Yes,144,108,"c3-standard-4 X 2
+c3-highcpu-4 X 3
+","c4-standard-4 X 3
+",15.0,2.0,801.44,520.23,-281.21000000000004
+19244,No,1758273,Pat,1449893,Cordial,001D000002GTJEqIAP,AWS,us-west-1,RAM,No,1505,1215,"m6i.large X 1
+r5n.2xlarge X 2
+c5n.4xlarge X 8
+","c5n.4xlarge X 9
+",11.0,1.0,7375.92,7095.6,-280.3199999999997
+60467,No,3238212,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,eu-west-2,RAM,Yes,67,93,"c7i.xlarge X 4
+m7i.large X 1
+","m7i.xlarge X 2
+m7i.large X 1
+",2.0,1.0,704.4,425.4,-279.0
+38953,No,2702710,Wynd Labs,2428089,Wynd Labs,001N100000TlTkGIAV,AWS,us-east-1,RAM,Yes,450,450,"c7i.4xlarge X 5
+","c8g.4xlarge X 5
+",1.0,1.0,2606.1,2329.0,-277.0999999999999
+48426,No,2960192,Tata Communications,2633214,tatacommunications,001N100000aXginIAC,AWS,ap-south-2,RAM,No,195,41,"m6i.large X 1
+r7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,472.31,200.18,-272.13
+54034,No,3084887,WRSTBND,1619419,WRSTBND,0013z00002uNGSKAA4,AWS,us-west-2,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 4
+","m7g.large X 1
+m8g.xlarge X 2
+",11.0,1.0,591.32,321.67,-269.65000000000003
+53217,No,3062101,WRSTBND,1619419,WRSTBND,0013z00002uNGSKAA4,AWS,us-east-2,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 4
+","m7g.large X 1
+m8g.xlarge X 2
+",11.0,1.0,591.32,321.67,-269.65000000000003
+53303,No,3064224,Bithumb-Redis-Non-Prod,2694618,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,67,120,"c7i.xlarge X 3
+m7i.large X 2
+","r8g.xlarge X 1
+m7g.large X 2
+",11.0,1.0,622.41,353.94,-268.46999999999997
+53562,No,3071177,Bithumb-Redis-Non-Prod,2694618,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,67,120,"c7i.xlarge X 3
+m7i.large X 2
+","r8g.xlarge X 1
+m7g.large X 2
+",11.0,1.0,622.41,353.94,-268.46999999999997
+37958,No,2677912,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,asia-east2,RAM,Yes,183,189,"c4-standard-4 X 2
+c4-standard-2 X 1
+n2-standard-4 X 2
+","n2-standard-2 X 1
+c4-highmem-4 X 2
+",5.0,1.0,899.48,631.65,-267.83000000000004
+33095,No,2404130,Aoc Redis Prod,1692869,IBM,0013z00002LZXPfAAP,AWS,us-east-1,RAM,Yes,6809,7191,"m6i.large X 1
+r6i.12xlarge X 5
+r7i.8xlarge X 1
+","r8g.8xlarge X 9
+",1.0,1.0,12652.94,12385.26,-267.6800000000003
+15058,No,1506735,Project 825781737110,1241190,Moonactive,001D00000248M6WIAU,GCP,europe-west1,RAM,No,271,189,"c3-highmem-4 X 1
+n2-standard-2 X 1
+n2-standard-4 X 3
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",6.0,1.0,758.64,497.1,-261.53999999999996
+26299,No,2106926,Groww,2694816,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south2,RAM,Yes,183,189,"c4-standard-4 X 2
+n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",4.0,1.0,726.06,469.61,-256.44999999999993
+27660,No,2174791,socar,1864854,SOCAR lnc.,0013z00002tObfbAAC,AWS,ap-northeast-2,RAM,Yes,93,39,"m5.large X 1
+c6i.2xlarge X 2
+","c8g.xlarge X 3
+",10.0,2.0,646.78,393.15,-253.63
+56421,No,3145433,Redis RUM,2330657,Redis Inc.,001N100000SOHh7IAH,AWS,us-east-1,Flash,Yes,3240,2844,"i4i.xlarge X 3
+i4i.2xlarge X 2
+","i4i.2xlarge X 3
+",2.0,2.0,1752.73,1502.34,-250.3900000000001
+28273,No,2201714,Asurion,1822498,Asurion,0013z00002LZWT8AAP,AWS,us-east-1,RAM,No,91,120,"m6i.large X 2
+m6i.xlarge X 1
+c7i.xlarge X 2
+","r8g.xlarge X 1
+m7g.large X 2
+",18.0,1.0,540.94,291.16,-249.78000000000003
+39369,No,2720519,(CT-GCP-Redis),2284117,Gamania HQ (Taipei),0013z00002kzjcyAAA,GCP,asia-east1,RAM,Yes,489,261,"c3d-highmem-8 X 2
+n2-standard-2 X 1
+","c4-highmem-4 X 3
+",4.0,2.0,909.87,661.02,-248.85000000000002
+59640,No,3220000,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,63,33,"c4-standard-2 X 3
+c4-highcpu-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,460.54,212.16,-248.38000000000002
+59734,No,3221979,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,63,33,"c4-standard-2 X 3
+c4-highcpu-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,460.54,212.16,-248.38000000000002
+57154,No,3162096,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,63,33,"c4-standard-2 X 3
+c4-highcpu-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,460.54,212.16,-248.38000000000002
+33284,No,2411742,BItkub,2183930,Bitkub,0013z00002ZBsseAAD,AWS,ap-southeast-1,RAM,Yes,325,270,"m6i.xlarge X 3
+m6i.large X 1
+c7i.xlarge X 1
+r7i.xlarge X 2
+","m8g.2xlarge X 3
+",6.0,1.0,1229.47,982.86,-246.61
+28471,No,2209839,HealthSherpa,1936358,Healthsherpa,0013z00002LcvmzAAB,AWS,us-east-1,RAM,Yes,570,450,"r6i.2xlarge X 3
+","r8g.xlarge X 5
+",5.0,1.0,1103.76,860.1,-243.65999999999997
+34687,No,2476355,RedisPMTeam,761977,Redis Labs (Testdummy) - DO NOT USE!!!,0013z00002KMdEUAA1,GCP,us-central1,RAM,Yes,745,603,"c4-highmem-8 X 2
+c4-highmem-16 X 1
+","c4-highmem-24 X 1
+c4-standard-2 X 2
+",3.0,2.0,1522.72,1283.48,-239.24
+54346,No,3094772,Candescent,2671390,Candescent,001N100000KAGkjIAH,GCP,us-west2,RAM,Yes,175,108,"c3-standard-4 X 3
+c3-highcpu-4 X 1
+n4-standard-2 X 1
+","c4-standard-4 X 3
+",17.0,1.0,759.43,520.23,-239.19999999999993
+17517,No,1659181,Vonage America LLC,734153,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,93,39,"m5.large X 1
+c6i.2xlarge X 2
+","c8g.xlarge X 3
+",5.0,1.0,610.71,373.53,-237.18000000000006
+36622,No,2599793,DBDOYC Inc.,2327844,Angkas,001N100000BWnLpIAL,GCP,asia-southeast1,RAM,Yes,552,435,"c4-highmem-8 X 3
+","c4-highmem-4 X 5
+",23.0,1.0,1408.86,1174.05,-234.80999999999995
+23405,No,1960393,Frescano Info tech Pvt Ltd,1056475,Frescano Info tech Pvt Ltd (Nextory),0013z00002Yu03UAAR,GCP,europe-north1,RAM,No,301,204,"c4-highmem-8 X 1
+n2-standard-8 X 1
+c4-standard-2 X 1
+","c4-highmem-8 X 1
+c4-standard-2 X 2
+",3.0,1.0,809.25,574.98,-234.26999999999998
+33324,No,2413455,Franco,2021138,Gruppo Maggioli,0013z00002LaOE7AAN,GCP,europe-west8,RAM,Yes,208,214,"c4-standard-16 X 1
+n2-standard-2 X 1
+c4-standard-2 X 1
+","c4-highmem-8 X 1
+c4-standard-2 X 1
+n4-standard-2 X 1
+",1.0,1.0,833.83,600.41,-233.42000000000007
+52228,No,3034043,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,sa-east-1,RAM,Yes,67,93,"m6i.large X 3
+c7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,736.71,512.71,-224.0
+56911,No,3156882,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 4
+","m7i.xlarge X 2
+m7i.large X 1
+",5.0,1.0,591.32,367.92,-223.40000000000003
+50196,No,2994232,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 4
+","m7i.xlarge X 2
+m7i.large X 1
+",9.0,1.0,591.32,367.92,-223.40000000000003
+50113,No,2992489,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 4
+","m7i.xlarge X 2
+m7i.large X 1
+",9.0,1.0,591.32,367.92,-223.40000000000003
+56920,No,3157223,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-west-2,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 4
+","m7i.xlarge X 2
+m7i.large X 1
+",5.0,1.0,591.32,367.92,-223.40000000000003
+20673,No,1816796,Blackpepper,1488286,Blackpepper,0013z00002nm5B4AAI,AWS,ap-southeast-2,RAM,Yes,395,93,"r8g.2xlarge X 2
+m7g.large X 1
+","c8g.2xlarge X 2
+m7g.large X 1
+",4.0,2.0,899.06,680.66,-218.39999999999998
+36620,No,2599745,DBDOYC Inc.,2327844,Angkas,001N100000BWnLpIAL,GCP,asia-southeast1,RAM,Yes,138,108,"n2-standard-2 X 1
+c4-highcpu-4 X 2
+n2-standard-4 X 2
+","c4-standard-4 X 3
+",25.0,1.0,743.84,534.15,-209.69000000000005
+36123,No,2568758,Groww,2694826,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,425.8,220.71,-205.09
+36339,No,2584251,Groww,2694814,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,425.8,220.71,-205.09
+34890,No,2487346,Groww,2694812,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,425.8,220.71,-205.09
+25275,No,2062051,Groww,2694808,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,425.8,220.71,-205.09
+24432,No,2021699,Project 908661419945,1274997,ICICI Bank Ltd,0013z00002LaFErAAN,GCP,asia-south2,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,425.8,220.71,-205.09
+32434,No,2379798,Groww,2694825,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south2,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",2.0,1.0,425.8,220.71,-205.09
+43981,No,2875033,Engineering,2360628,Wisdomise,001N100000ZbEO7IAN,AWS,eu-west-3,RAM,No,220,120,"r8g.2xlarge X 1
+m7g.large X 2
+","r8g.xlarge X 1
+m7g.large X 2
+",2.0,2.0,543.07,341.03,-202.04000000000008
+20995,No,1833139,IBISWorld,1537229,IBIS World (Australia),0013z00002qDYeIAAW,AWS,us-west-2,RAM,Yes,1613,1613,"m5.large X 1
+r6i.8xlarge X 2
+","r8g.8xlarge X 2
+m7g.large X 1
+",1.0,1.0,3013.44,2811.85,-201.59000000000015
+39511,No,2724961,Global-e,2298739,GlobalE,0013z00002gvnJRAAY,AWS,eu-west-1,RAM,Yes,795,795,"r7i.4xlarge X 2
+m6i.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,1807.33,1606.33,-201.0
+57680,No,3172970,Zoominfo-AWS,2762031,ZoomInfo,0013z00002LZY1oAAH,AWS,us-west-1,RAM,No,795,795,"r7i.4xlarge X 2
+m6i.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,1798.72,1598.42,-200.29999999999995
+33008,No,2401183,Thor,837881,"Snocko Technologies Co., Ltd.",0013z00002OrFieAAF,AWS,ap-southeast-1,RAM,Yes,93,93,"m6i.large X 1
+c6i.2xlarge X 2
+","m7i.xlarge X 2
+m7i.large X 1
+",1.0,1.0,659.92,459.9,-200.01999999999998
+37520,No,2657962,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,asia-east2,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","n2-standard-2 X 1
+c4-standard-2 X 2
+",1.0,1.0,496.03,297.05,-198.97999999999996
+59753,No,3222419,Network18,1927464,Network 18 Group,001D0000028agDWIAY,GCP,asia-south1,RAM,Yes,456,383,"c4-highmem-8 X 1
+c4-standard-2 X 1
+c4-highmem-4 X 3
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",19.0,1.0,1063.67,865.65,-198.0200000000001
+52987,No,3055580,SH+ Marketplace,2744240,TELUS,0013z00002LaFdPAAV,AWS,ca-central-1,RAM,Yes,795,795,"r7i.4xlarge X 2
+m6i.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,1770.55,1573.61,-196.94000000000005
+47126,No,2935379,Stay22 Technologies Inc.,2219884,Stay22,001D0000022F5YWIA0,GCP,us-central1,RAM,Yes,159,189,"c4-standard-4 X 4
+c4-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",10.0,1.0,648.0,451.4,-196.60000000000002
+56537,No,3148392,GOES,2703769,goes,001N100000b2vOfIAI,GCP,us-east1,RAM,Yes,159,189,"c4-standard-4 X 4
+c4-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",3.0,1.0,648.0,451.4,-196.60000000000002
+39249,No,2715000,Suki.AI,2063777,Suki AI,0013z00002lZAvMAAW,GCP,us-central1,RAM,No,512,407,"c4-highmem-16 X 1
+c4-highmem-4 X 1
+n2-standard-4 X 1
+","c4-highmem-16 X 1
+c4-standard-2 X 2
+",8.0,1.0,1093.52,902.8,-190.72000000000003
+43339,No,2859423,IIFL Capital Prod,2431853,IIFL Capital Services Limited,0013z00002LaFEwAAN,AWS,ap-south-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",2.0,1.0,472.31,283.7,-188.61
+23034,No,1938909,REW.ca,19598,REW.CA,0013z00002QQjIrAAL,AWS,ca-central-1,RAM,Yes,470,395,"r6i.2xlarge X 2
+r6i.xlarge X 1
+","r8g.2xlarge X 2
+m7g.large X 1
+",7.0,1.0,1007.4,820.03,-187.37
+31660,No,2348187,MS International,2102699,"M S International, Inc.",0013z00002LZXqjAAH,GCP,us-west2,RAM,No,111,37,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",5.0,1.0,438.88,254.94,-183.94
+43225,No,2856710,hsl-aws-redis-prod,1660915,HDFC Securities Ltd,0013z00002MFSZhAAP,AWS,ap-south-2,RAM,No,120,43,"m6i.large X 2
+r7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,346.75,163.93,-182.82
+48581,No,2962537,Structify,2657976,Structify,001N100000bK65fIAC,GCP,us-east1,RAM,Yes,137,108,"c3-standard-4 X 2
+c4-standard-2 X 1
+c4-highcpu-4 X 2
+","c4-standard-4 X 3
+",3.0,1.0,613.5,432.96,-180.54000000000002
+39199,No,2712710,Cheap Flights Fares  LLC,2434402,Cheap Flights Fares,001N100000APHfrIAH,AWS,us-west-2,RAM,Yes,795,795,"r7i.4xlarge X 2
+m6i.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,1615.34,1435.71,-179.62999999999988
+35080,No,2501856,Yedidya,2251695,Play Perfect,0013z00002kU0b5AAC,AWS,us-east-1,RAM,Yes,795,795,"r7i.4xlarge X 2
+m6i.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",2.0,2.0,1615.34,1435.71,-179.62999999999988
+23749,No,1978630,Frontier,1669670,Frontier Communications,0013z00002LZbRjAAL,AWS,us-east-1,RAM,Yes,273,395,"m6i.large X 1
+m6i.2xlarge X 2
+m7i.xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",6.0,1.0,925.06,747.63,-177.42999999999995
+27616,No,2171632,Zeus,668373,"Snocko Technologies Co., Ltd.",0013z00002OrFieAAF,AWS,ap-southeast-1,RAM,Yes,69,39,"m6i.large X 2
+c7i.xlarge X 3
+","c7i.xlarge X 3
+",22.0,1.0,625.89,450.69,-175.2
+42619,No,2843578,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,us-east4,RAM,Yes,285,261,"c3-standard-4 X 2
+c4-standard-2 X 1
+c4-highmem-4 X 2
+","c4-highmem-4 X 3
+",5.0,1.0,745.8,571.02,-174.77999999999997
+51412,No,3017681,cosmica-redis-account,2644810,stealthplatform,001N100000asUg6IAE,GCP,europe-west8,RAM,Yes,99,37,"c4-standard-4 X 1
+c4-standard-2 X 1
+n2-standard-4 X 1
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",17.0,1.0,413.86,240.89,-172.97000000000003
+39308,No,2718114,Preston,2437664,[Personal] prestuun@gmail.com,001N100000TwI8jIAF,GCP,us-west2,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,425.8,254.94,-170.86
+37769,No,2668936,FlowImpact SquareCoil,2320793,SquareCoil,001N100000P4DUvIAN,GCP,us-west2,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,425.8,254.94,-170.86
+23562,No,1969487,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,No,47,41,"n2-standard-2 X 1
+n2-highcpu-8 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",1.0,1.0,489.63,319.1,-170.52999999999997
+28332,No,2204334,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,47,41,"n2-standard-2 X 1
+n2-highcpu-8 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",1.0,1.0,489.63,319.1,-170.52999999999997
+23561,No,1969483,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,No,47,41,"n2-standard-2 X 1
+n2-highcpu-8 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",1.0,1.0,489.63,319.1,-170.52999999999997
+27415,No,2160345,Project 215793694109,1889389,FamilyZone,0013z00002axXNrAAM,GCP,us-central1,RAM,Yes,438,270,"c3-standard-8 X 1
+c3-highcpu-22 X 2
+","c4-highcpu-16 X 3
+",1.0,1.0,1660.45,1490.25,-170.20000000000005
+10206,No,1211008,inlineapps ltd.,469089,inline apps,0013z00002OrFUhAAN,GCP,asia-northeast1,RAM,Yes,207,195,"n2-standard-2 X 1
+n2-highcpu-16 X 2
+n2-standard-4 X 2
+","c4-highcpu-16 X 2
+n4-standard-2 X 1
+",2.0,1.0,1530.3,1360.97,-169.32999999999993
+13940,No,1429746,Project 319431187421,1167885,ICICI Bank Ltd,0013z00002LaFErAAN,GCP,asia-south1,RAM,Yes,143,37,"c3d-highmem-4 X 1
+n2-standard-2 X 1
+c3d-highcpu-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,385.04,220.71,-164.33
+31337,No,2328341,Asurion,1822498,Asurion,0013z00002LZWT8AAP,AWS,us-east-1,RAM,Yes,755,795,"m6i.large X 1
+r7i.2xlarge X 2
+r7i.xlarge X 2
+r6i.xlarge X 2
+","r8g.4xlarge X 2
+m7g.large X 1
+",9.0,1.0,1596.96,1435.71,-161.25
+17630,No,1667077,pm,1379985,Jaya Agung Indonesia,0013z00002foVypAAE,GCP,asia-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,2.0,403.39,245.64,-157.75
+48406,No,2959726,Tata Communications,2633214,tatacommunications,001N100000aXginIAC,AWS,ap-south-1,RAM,No,93,93,"m7i.xlarge X 2
+m7i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,387.08,229.9,-157.17999999999998
+14757,No,1488313,Project 231525919725,1218558,BLOOMREACH,0013z00002dWHOQAA4,GCP,europe-west1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,389.9,233.64,-156.26
+39858,No,2740369,Privacidad Digital SLU,2452808,{{Personal}} roque@asociacionepd.es,001N100000aMWRpIAO,GCP,europe-west1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,389.9,233.64,-156.26
+51581,No,3021455,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,Yes,67,93,"m6i.large X 3
+c7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,513.95,358.55,-155.40000000000003
+60606,No,3241509,Oscilar Inc.,2305211,Oscilar,001N100000JP1afIAD,AWS,ca-central-1,RAM,Yes,65,93,"c8g.xlarge X 3
+m7g.large X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",8.0,1.0,513.74,358.61,-155.13
+46969,No,2932598,AUI,1203445,AUI,0013z00002gCHDHAA4,GCP,us-east4,RAM,Yes,71,87,"c3-highcpu-4 X 2
+c4-standard-2 X 2
+c4-highcpu-4 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",30.0,1.0,514.01,359.36,-154.64999999999998
+26840,No,2132751,HoneyBook,117250,"HoneyBook, Inc.",0013z00002LceNtAAJ,AWS,us-east-1,RAM,Yes,399,395,"r7i.xlarge X 2
+m7i.xlarge X 1
+r6i.xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",10.0,1.0,901.41,747.63,-153.77999999999997
+23772,No,1979398,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,459,195,"n2-standard-2 X 1
+n1-standard-16 X 2
+","c4-highcpu-16 X 2
+n4-standard-2 X 1
+",5.0,1.0,1514.64,1360.97,-153.67000000000007
+43335,No,2859333,hsl-aws-redis-uat,1481520,HDFC Securities Ltd,0013z00002MFSZhAAP,AWS,ap-south-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,383.39,229.9,-153.48999999999998
+43858,No,2871413,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,111,33,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",3.0,1.0,365.31,212.16,-153.15
+30975,No,2309401,Joe,1497600,Gordian Software,0013z00002njCgdAAE,AWS,us-west-2,RAM,Yes,273,270,"r8g.xlarge X 2
+m7g.large X 1
+m8g.xlarge X 2
+","r8g.xlarge X 3
+",24.0,2.0,665.71,516.06,-149.6500000000001
+52093,No,3030867,i360,259572,i360,0013z00002OrFRIAA3,AWS,us-east-1,RAM,Yes,67,93,"m6i.large X 3
+c7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",11.0,1.0,470.86,321.67,-149.19
+59517,No,3217104,QCommerce Production,2785242,Delivery Hero SE,0013z00002LaIjNAAV,AWS,ap-southeast-1,RAM,No,2423,2397,"r8g.8xlarge X 3
+m7g.large X 2
+","r8g.8xlarge X 3
+",4.0,1.0,5128.8,4979.88,-148.92000000000007
+23354,No,1957922,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,2398,2397,"r7i.4xlarge X 1
+m6i.large X 2
+r7i.2xlarge X 2
+r7i.8xlarge X 2
+","r7i.8xlarge X 3
+",12.0,1.0,4930.42,4782.96,-147.46000000000004
+59699,No,3221297,BMA International FZE,2894208,BMA International FZE,001Tl00000dddb1IAA,GCP,me-central2,RAM,Yes,67,87,"n2-standard-2 X 1
+c4-highcpu-4 X 2
+n4-standard-2 X 2
+","c4-standard-4 X 2
+n2-standard-2 X 1
+",2.0,1.0,722.62,575.18,-147.44000000000005
+54401,No,3096255,ecobee,2682651,ecobee,001D000002IcjukIAB,GCP,us-central1,RAM,No,87,37,"c4-standard-4 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 3
+",3.0,1.0,359.36,212.16,-147.20000000000002
+37501,No,2657184,Chris,2390207,Further,0013z00002LcsimAAB,GCP,us-central1,RAM,Yes,87,33,"c4-standard-4 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 3
+",4.0,2.0,359.36,212.16,-147.20000000000002
+24672,No,2035252,Inshorts Pte Limited,1758030,Inshorts Pte Limited,001D000001svUJ5IAM,GCP,asia-south1,RAM,Yes,7009,6979,"c4-highmem-144 X 2
+c4-standard-2 X 3
+","c4-highmem-144 X 2
+c4-standard-2 X 1
+",26.0,1.0,14478.13,14330.99,-147.13999999999942
+53538,No,3070602,Hensa ,2627497,xendit,0013z00002pkcgYAAQ,AWS,ap-southeast-1,RAM,Yes,119,93,"m6i.large X 1
+c7i.xlarge X 2
+m7i.xlarge X 2
+","c8g.2xlarge X 2
+m7g.large X 1
+",47.0,1.0,755.98,609.64,-146.34000000000003
+31928,No,2358884,Aocredis Dev,1692831,IBM,0013z00002LZXPfAAP,AWS,us-west-2,RAM,Yes,220,120,"m6i.large X 2
+r7i.2xlarge X 1
+","m7g.large X 2
+m8g.2xlarge X 1
+",2.0,1.0,526.48,381.24,-145.24
+44411,No,2881406,Groww,2723235,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,No,2457,1885,"c3d-highmem-4 X 2
+c3d-highmem-16 X 4
+n2-standard-2 X 1
+c3d-standard-4 X 2
+c4-highmem-4 X 2
+","c4-highmem-16 X 5
+",6.0,1.0,4105.6,3960.4,-145.20000000000027
+28422,No,2208076,Frank,1945888,Metrics That Matter,001N1000003j50FIAQ,GCP,us-east4,RAM,Yes,111,108,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 3
+",3.0,1.0,576.59,432.96,-143.63000000000005
+29782,No,2257832,Frank,1945888,Metrics That Matter,001N1000003j50FIAQ,GCP,us-east4,RAM,Yes,111,108,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 3
+",3.0,1.0,576.59,432.96,-143.63000000000005
+34636,No,2472580,Travel and Leisure Co,2174564,Travel + Leisure,0013z00002rejN1AAI,AWS,us-west-2,RAM,Yes,775,795,"m6i.large X 1
+r6i.2xlarge X 2
+r7i.2xlarge X 2
+","r8g.4xlarge X 2
+m7g.large X 1
+",2.0,1.0,1578.56,1435.71,-142.8499999999999
+31345,No,2328642,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+36626,No,2600300,Sagi,1496867,Lumana Inc.,001N100000OzZkcIAF,GCP,us-east1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+31344,No,2328638,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+27558,No,2168039,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+36627,No,2600302,Sagi,1496867,Lumana Inc.,001N100000OzZkcIAF,GCP,us-west1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+23612,No,1971592,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,No,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,354.55,212.16,-142.39000000000001
+36625,No,2600272,Sagi,1496867,Lumana Inc.,001N100000OzZkcIAF,GCP,us-central1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+17417,No,1652647,LivePerson VoiceCore Dev,1648951,"LivePerson, Inc.",0013z00002LZb1UAAT,GCP,us-east1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+31346,No,2328644,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,111,37,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,354.55,212.16,-142.39000000000001
+35315,No,2516042,GAIL,2273111,Gail,0013z00002qCUlfAAG,GCP,us-central1,RAM,Yes,111,37,"c4-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,354.36,212.16,-142.20000000000002
+41547,No,2812962,Quago,2409257,Quago,001N1000009ZxBJIA0,GCP,us-east1,RAM,No,304,252,"c4-standard-2 X 2
+c4-standard-24 X 1
+","c4-standard-8 X 3
+",7.0,2.0,1007.37,865.92,-141.45000000000005
+23592,No,1970278,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,489,195,"n2-standard-16 X 2
+n2-standard-2 X 1
+","c4-highcpu-16 X 2
+c4-standard-2 X 1
+",1.0,1.0,1205.51,1064.22,-141.28999999999996
+54387,No,3095956,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,120,120,"m6i.large X 2
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",1.0,1.0,346.75,205.69,-141.06
+57718,No,3173964,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,120,120,"m6i.large X 2
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",1.0,1.0,346.75,205.69,-141.06
+55110,No,3114333,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,120,120,"m6i.large X 2
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",2.0,1.0,346.75,205.69,-141.06
+48040,No,2952913,SpringShot,2390305,Springshot,0013z00002reUEkAAM,AWS,us-west-1,RAM,No,117,93,"m7i.xlarge X 3
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,515.1,375.28,-139.82000000000005
+23564,No,1969564,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,No,46,37,"n2-standard-2 X 2
+n2-highcpu-8 X 1
+","c4-standard-2 X 3
+",2.0,1.0,351.18,212.16,-139.02
+21348,No,1850200,LivePerson Tenfold QA,2627976,"LivePerson, Inc.",0013z00002LZb1UAAT,GCP,us-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",2.0,1.0,348.37,212.16,-136.21
+23717,No,1976480,Nomad Health,756270,Nomad Health,0013z00002LcowTAAR,GCP,us-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,348.37,212.16,-136.21
+30859,No,2303096,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+13170,No,1380029,Project 901948575860,1122059,Avaya,0013z00002fHIuFAAW,GCP,us-east1,RAM,No,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+26158,No,2099908,GCPクラウド,1794489,BANDAI NAMCO Entertainment Inc.,0013z00002hUUnBAAW,GCP,us-central1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+18815,No,1740739,LivePerson Tenfold Dev,2627982,GCP,0013z00002XSO7BAAX,GCP,us-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+30844,No,2302254,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+26122,No,2098059,Sagent Lending Technologies,1807205,Sagent Lending,0013z00002NQgbpAAD,GCP,us-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+27884,No,2186909,Sagent Lending Technologies,1807205,Sagent Lending,0013z00002NQgbpAAD,GCP,us-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+13542,No,1409116,Project 830661842512,1141627,omniX Labs,0013z00002yVNyRAAW,GCP,us-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+17487,No,1656578,Project 100048778843,1386035,FanGraphs,0013z00002l0RjfAAE,GCP,us-east1,RAM,No,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+30747,No,2298127,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+25337,No,2065671,LivePerson Tenfold Alpha,2627967,"LivePerson, Inc.",0013z00002LZb1UAAT,GCP,us-east1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+30325,No,2281399,Nomad Health,756270,Nomad Health,0013z00002LcowTAAR,GCP,us-east1,RAM,Yes,105,33,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",3.0,1.0,348.37,212.16,-136.21
+22069,No,1887858,Google,1612576,[Personal] codyhill@google.com,0013z00002shtblAAA,GCP,us-central1,RAM,No,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,348.37,212.16,-136.21
+17991,No,1685596,Project 797332289503,1335236,Bending Spoons S.p.A.,0013z00002VkrQTAAZ,GCP,us-central1,RAM,Yes,105,37,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",4.0,1.0,348.37,212.16,-136.21
+31151,No,2320492,Jack,1559129,Easy Games,001N1000001vvKMIAY,GCP,us-central1,RAM,No,105,33,"c4-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 3
+",8.0,1.0,348.18,212.16,-136.02
+27947,No,2190721,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,us-east-1,RAM,Yes,195,93,"m6i.large X 1
+r7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,456.4,321.67,-134.72999999999996
+41666,No,2817661,Astrotalk,2493564,AstroTalk,0013z00002izqYFAAY,AWS,ap-south-1,RAM,No,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,334.35,200.18,-134.17000000000002
+54771,No,3106533,Groww,2723235,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,AWS,ap-south-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,334.35,200.18,-134.17000000000002
+48340,No,2958445,Paymentsense,2246318,Tutorials Dojo,001N100000LqkIoIAJ,GCP,europe-west2,RAM,No,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,374.47,241.83,-132.64000000000001
+42819,No,2848798,Paymentsense,2246318,Tutorials Dojo,001N100000LqkIoIAJ,GCP,europe-west2,RAM,No,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",3.0,1.0,374.47,241.83,-132.64000000000001
+47091,No,2934922,DBDOYC Inc.,2327844,Angkas,001N100000BWnLpIAL,GCP,asia-southeast1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",3.0,1.0,393.9,261.75,-132.14999999999998
+41124,No,2793878,San Services,2382644,San Services Ind,001N100000WUoMjIAL,AWS,ca-central-1,RAM,Yes,221,270,"c8g.xlarge X 2
+r8g.xlarge X 2
+m7g.large X 1
+","r8g.xlarge X 3
+",6.0,2.0,697.15,565.2,-131.94999999999993
+44057,No,2876576,Tri Adi Bersama,2503751,Anteraja,0013z00002VlQOoAAN,AWS,ap-southeast-1,RAM,No,750,795,"r7i.2xlarge X 3
+r7i.xlarge X 2
+","r8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,1864.13,1734.42,-129.71000000000004
+8145,No,1102643,Moneytree KK,1145666,Moneytree KK,0013z00002OrFXQAA3,AWS,ap-northeast-1,RAM,Yes,795,795,"m6i.large X 1
+r6i.4xlarge X 2
+","r8g.4xlarge X 2
+m7g.large X 1
+",9.0,1.0,1865.88,1736.9,-128.98000000000002
+27945,No,2190718,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,ap-southeast-2,RAM,Yes,195,93,"m5.large X 1
+r6i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,528.52,402.08,-126.44
+52378,No,3038021,evaluation,1532691,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,189,87,"n2-standard-2 X 1
+c4-highmem-4 X 2
+","c4-standard-4 X 2
+n4-standard-2 X 1
+",19.0,2.0,579.86,455.75,-124.11000000000001
+49050,No,2971612,chungyo,2277830,"Chung Yo Department Store Co., Ltd.",001D00000277hLYIAY,GCP,asia-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",5.0,2.0,369.67,245.64,-124.03000000000003
+39501,No,2724387,chungyo,2277830,"Chung Yo Department Store Co., Ltd.",001D00000277hLYIAY,GCP,asia-east1,RAM,Yes,47,33,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",6.0,2.0,369.67,245.64,-124.03000000000003
+48485,No,2961240,chungyo,2277830,"Chung Yo Department Store Co., Ltd.",001D00000277hLYIAY,GCP,asia-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,2.0,369.67,245.64,-124.03000000000003
+48482,No,2961207,chungyo,2277830,"Chung Yo Department Store Co., Ltd.",001D00000277hLYIAY,GCP,asia-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,2.0,369.67,245.64,-124.03000000000003
+46567,No,2925083,chungyo,2277830,"Chung Yo Department Store Co., Ltd.",001D00000277hLYIAY,GCP,asia-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,2.0,369.67,245.64,-124.03000000000003
+46573,No,2925198,chungyo,2277830,"Chung Yo Department Store Co., Ltd.",001D00000277hLYIAY,GCP,asia-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,2.0,369.67,245.64,-124.03000000000003
+46566,No,2925063,chungyo,2277830,"Chung Yo Department Store Co., Ltd.",001D00000277hLYIAY,GCP,asia-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,2.0,369.67,245.64,-124.03000000000003
+55627,No,3126440,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",3.0,1.0,302.29,178.79,-123.50000000000003
+12378,No,1330506,Cimpress Schweiz GmbH,1005629,Cimpress,001D000002AQ0SPIA1,AWS,eu-west-1,RAM,Yes,117,41,"m8g.xlarge X 3
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,438.18,315.45,-122.73000000000002
+36511,No,2593438,Prompt Security,2303790,Prompt Security,001N100000PU33oIAD,AWS,ap-south-1,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,321.93,200.18,-121.75
+24457,No,2024083,Groww,2703083,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,340.64,220.71,-119.92999999999998
+40615,No,2774608,Groww,2633149,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,340.64,220.71,-119.92999999999998
+35112,No,2503250,Groww,2633140,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,340.64,220.71,-119.92999999999998
+35874,No,2552858,Groww,2633142,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,340.64,220.71,-119.92999999999998
+28715,No,2219682,Network18,1927464,Network 18 Group,001D0000028agDWIAY,GCP,asia-south1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",2.0,2.0,340.64,220.71,-119.92999999999998
+24058,No,1995548,Groww,2703079,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,340.64,220.71,-119.92999999999998
+24318,No,2012276,Groww,2694821,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south2,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,340.64,220.71,-119.92999999999998
+42118,No,2832154,Aladia,1887628,[Personal] leulabay1@gmail.com,001N100000C5lIpIAJ,GCP,europe-west1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,351.46,233.64,-117.82
+40257,No,2758007,Kontext,2463553,Kontext,001N100000UqpV1IAJ,GCP,us-central1,RAM,No,331,252,"c4-standard-8 X 2
+c4-standard-4 X 1
+c4-standard-2 X 1
+n2-highmem-4 X 1
+","c4-standard-8 X 3
+",2.0,1.0,983.67,865.92,-117.75
+10747,No,1241832,Project 869779207765,996565,KNOLSKAPE Solutions Pte Ltd,0013z00002Mf0FuAAJ,GCP,asia-southeast1,RAM,Yes,302,261,"c4-standard-2 X 2
+n2-highmem-4 X 2
+n2-standard-4 X 1
+","c4-highmem-4 X 3
+",5.0,1.0,821.57,704.43,-117.1400000000001
+21273,No,1845377,Geoffrey,1560284,PRS Guitars,0013z00002r73yjAAA,GCP,us-east4,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,328.21,212.16,-116.04999999999998
+47075,No,2934677,Asurion - GCP,1825861,Asurion,0013z00002LZWT8AAP,GCP,us-east4,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,328.21,212.16,-116.04999999999998
+28438,No,2208698,Andres Eduardo,1896769,Falabella,0013z00002LbL5JAAV,GCP,us-east4,RAM,Yes,239,189,"c3-highmem-4 X 1
+c3-standard-8 X 1
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,567.44,451.4,-116.04000000000008
+41056,No,2791341,LazyLand SA,896321,[Personal] dmpanis@gmail.com,0013z00002S9iTGAAZ,GCP,europe-west3,RAM,No,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,365.4,250.38,-115.01999999999998
+48314,No,2957941,Tata Communications,2633214,tatacommunications,001N100000aXginIAC,AWS,ap-south-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,277.77,163.93,-113.83999999999997
+57836,No,3176833,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,277.77,163.93,-113.83999999999997
+56117,No,3137984,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,277.77,163.93,-113.83999999999997
+56251,No,3141340,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,277.77,163.93,-113.83999999999997
+58149,No,3183368,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,277.77,163.93,-113.83999999999997
+53394,No,3066100,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,277.77,163.93,-113.83999999999997
+55946,No,3134080,Jupiter Money,2701842,Jupiter Money,0013z00002OsO9fAAF,AWS,ap-south-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",2.0,2.0,277.77,163.93,-113.83999999999997
+39689,No,2733338,Oscilar Inc.,2305211,Oscilar,001N100000JP1afIAD,AWS,ap-southeast-1,RAM,Yes,93,41,"m6i.large X 1
+m7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",6.0,2.0,455.52,342.04,-113.47999999999996
+33181,No,2407849,OZONETEL Communications pvt ltd,1234342,Ozonetel Communications Inc.,001N100000EF3QtIAL,AWS,us-east-1,RAM,Yes,450,395,"r8g.xlarge X 5
+","r8g.2xlarge X 2
+m7g.large X 1
+",12.0,2.0,860.1,747.63,-112.47000000000003
+43090,No,2854284,Narklm,1987204,intentX,0013z00002vVJZZAA4,GCP,europe-west4,RAM,Yes,47,37,"c3-highcpu-4 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 3
+",5.0,1.0,334.92,222.66,-112.26000000000002
+57631,No,3172034,Verifone,760906,Verifone,001N100000EF2y4IAD,AWS,eu-west-2,RAM,Yes,65,93,"c8g.xlarge X 2
+m7g.large X 3
+","m7g.large X 1
+m8g.xlarge X 2
+",10.0,2.0,482.49,372.01,-110.48000000000002
+27676,No,2176119,Andres Eduardo,1896769,Falabella,0013z00002LbL5JAAV,GCP,us-east4,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.33,212.16,-107.16999999999999
+14722,No,1484964,Deep Sentinel,504712,Deep Sentinel,001D000002DaBSNIA3,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+43586,No,2865194,Sagent Lending Technologies,1807205,Sagent Lending,0013z00002NQgbpAAD,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+42671,No,2844913,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+43582,No,2865063,Sagent Lending Technologies,1807205,Sagent Lending,0013z00002NQgbpAAD,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+46538,No,2924576,VHX,10459,Vimeo,0013z00002LZdInAAL,GCP,us-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+31421,No,2334675,Nuitee,2089065,Nuitee,001N100000CFukaIAD,GCP,us-east1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+43701,No,2867838,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",2.0,1.0,319.29,212.16,-107.13000000000002
+43857,No,2871411,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",2.0,1.0,319.29,212.16,-107.13000000000002
+42672,No,2844914,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+48740,No,2965573,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+43856,No,2871410,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",2.0,1.0,319.29,212.16,-107.13000000000002
+43608,No,2865765,Sagent Lending Technologies,1807205,Sagent Lending,0013z00002NQgbpAAD,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+43617,No,2866058,Sagent Lending Technologies,1807205,Sagent Lending,0013z00002NQgbpAAD,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",1.0,1.0,319.29,212.16,-107.13000000000002
+47320,No,2938796,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,47,33,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 3
+",3.0,1.0,319.29,212.16,-107.13000000000002
+49663,No,2983836,AUI,1203445,AUI,0013z00002gCHDHAA4,GCP,us-central1,RAM,Yes,47,37,"c3-highcpu-4 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 3
+",9.0,1.0,319.1,212.16,-106.94000000000003
+44538,No,2885211,Stay22 Technologies Inc.,2219884,Stay22,001D0000022F5YWIA0,GCP,us-central1,RAM,No,43,33,"c3-highcpu-4 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 3
+",11.0,1.0,319.1,212.16,-106.94000000000003
+36946,No,2621165,Freightview,564247,Freightview,0013z00002OrFPqAAN,GCP,us-east4,RAM,Yes,47,37,"c3-highcpu-4 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 3
+",5.0,1.0,319.1,212.16,-106.94000000000003
+59778,No,3222982,Crefitech DEV,2876281,Crefisa,0013z00002LbGR8AAN,AWS,sa-east-1,RAM,No,65,39,"c8g.xlarge X 2
+m7g.large X 3
+","c8g.xlarge X 3
+",11.0,2.0,641.67,535.14,-106.52999999999997
+60719,No,3243840,Crefitech HMG,2881764,prestadorserv,001N100000a5vDDIAY,AWS,sa-east-1,RAM,Yes,67,39,"c8g.xlarge X 2
+m7g.large X 3
+","c8g.xlarge X 3
+",8.0,2.0,641.67,535.14,-106.52999999999997
+31601,No,2344655,Zapier Security,2053772,Zapier,0013z00002Lcu1EAAR,AWS,us-east-1,RAM,Yes,795,795,"r6i.4xlarge X 2
+m5.large X 1
+","r8g.4xlarge X 2
+m7g.large X 1
+",2.0,1.0,1541.76,1435.71,-106.04999999999995
+28491,No,2211040,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,93,117,"m5.large X 1
+c6i.2xlarge X 2
+","m7i.xlarge X 3
+",3.0,1.0,570.13,464.49,-105.63999999999999
+35169,No,2507624,GetEmails,1146829,GetEmails,0013z00002euritAAA,AWS,us-west-2,RAM,No,220,195,"m6i.large X 2
+r6i.2xlarge X 1
+","r8g.xlarge X 2
+m7g.large X 1
+",2.0,1.0,508.08,403.61,-104.46999999999997
+35785,No,2547668,Sagi,1496867,Lumana Inc.,001N100000OzZkcIAF,GCP,us-central1,RAM,Yes,74,87,"n2-standard-2 X 3
+c4-highcpu-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",8.0,2.0,461.11,359.36,-101.75
+36928,No,2618250,Bee Holding SAS,1634289,Bee Holding SAS,0013z00002tNF3gAAG,GCP,us-central1,RAM,Yes,74,87,"n2-standard-2 X 3
+c4-highcpu-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",5.0,1.0,461.11,359.36,-101.75
+37369,No,2648382,Clearstreet Dev,2192398,Clear Street,0013z00002oO7UQAA0,AWS,us-east-1,Flash,Yes,1911,1911,"i7i.2xlarge X 2
+m7i.large X 1
+","i4i.2xlarge X 2
+m7i.large X 1
+",1.0,1.0,1175.88,1075.14,-100.74000000000001
+29799,No,2258690,Zee5,1777330,Zee Entertainment Enterprises Limited,0013z00002LaXSRAA3,GCP,asia-south1,RAM,Yes,78,33,"c4-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",13.0,1.0,317.46,220.71,-96.74999999999997
+31765,No,2353784,Mandiri Sekuritas,2111947,Mandiri Sekuritas,0013z00002mspelAAA,GCP,asia-southeast2,RAM,No,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",2.0,1.0,381.41,285.3,-96.11000000000001
+49046,No,2971567,Benedictus,2666255,CIMB Niaga,0013z00002cE3LlAAK,GCP,asia-southeast2,RAM,No,74,33,"c4-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",2.0,1.0,380.91,285.3,-95.61000000000001
+23200,No,1947582,Groww,2694816,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,336,261,"n2-highmem-4 X 3
+","c4-highmem-4 X 3
+",5.0,1.0,689.31,594.06,-95.25
+43903,No,2872532,bwell,2538302,bwell,0013z00002i18hGAAQ,AWS,us-east-1,RAM,Yes,41,43,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 1
+m7g.large X 2
+",27.0,1.0,330.7,235.59,-95.10999999999999
+39503,No,2724527,Tradesyncer B.V.,2433845,Tradesyncer,001N100000UHv8kIAD,AWS,us-east-1,RAM,Yes,395,395,"m6i.large X 1
+r7i.2xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",2.0,1.0,842.72,747.63,-95.09000000000003
+42998,No,2852504,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,395,395,"m6i.large X 1
+r7i.2xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,842.72,747.63,-95.09000000000003
+12205,No,1323584,Project 615138093336,1071011,"Inovonics, Inc",0013z00002LcsPzAAJ,GCP,us-central1,RAM,Yes,239,87,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",2.0,1.0,453.61,359.36,-94.25
+24211,No,2005471,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,75,37,"n2-standard-2 X 2
+n1-standard-4 X 1
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",2.0,1.0,359.88,266.71,-93.17000000000002
+23771,No,1979382,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,75,37,"n2-standard-2 X 2
+n1-standard-4 X 1
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",3.0,1.0,359.88,266.71,-93.17000000000002
+60543,No,3240213,BRISKEN Cloud Services LLC,1766014,BRISKEN Cloud Services LLC,0013z00002yUK39AAG,AWS,eu-central-1,RAM,Yes,93,120,"m7g.large X 4
+m8g.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",4.0,1.0,442.57,350.28,-92.29000000000002
+37716,No,2666821,Cars24,2398352,CARS24 SERVICES PRIVATE LIMITED,0013z00002MFSYfAAP,GCP,asia-south1,RAM,Yes,47,37,"n2-standard-2 X 1
+c3d-highcpu-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,312.86,220.71,-92.15
+17223,No,1644369,Project 276630251,1373063,Apna,0013z00002ebbrBAAQ,GCP,asia-south1,RAM,Yes,47,37,"n2-standard-2 X 1
+c3d-highcpu-4 X 2
+","c4-standard-2 X 3
+",6.0,1.0,312.86,220.71,-92.15
+20147,No,1789841,Project 1035356109620,1519914,Com2us Corporation,0013z00002LbSrLAAV,GCP,asia-northeast3,RAM,No,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,364.12,272.49,-91.63
+60624,No,3241856,Fingerprint,2085591,Fingerprint,001N100000EF43sIAD,AWS,us-west-2,RAM,Yes,67,93,"c8g.xlarge X 2
+m7g.large X 3
+","m7g.large X 1
+m8g.xlarge X 2
+",4.0,1.0,411.61,321.67,-89.94
+17972,No,1684726,Vonage America LLC,734153,Vonage,0013z00002LZbHIAA1,AWS,us-east-1,RAM,Yes,117,195,"c6i.2xlarge X 3
+","m8g.xlarge X 5
+",5.0,1.0,744.6,655.25,-89.35000000000002
+57591,No,3171315,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-2,RAM,Yes,195,93,"m6i.large X 1
+r7i.xlarge X 2
+","m7i.xlarge X 2
+m7i.large X 1
+",1.0,1.0,456.4,367.92,-88.47999999999996
+57595,No,3171381,Talkdesk,2195470,Talkdesk,0013z00002MGel4AAD,AWS,us-east-1,RAM,Yes,195,93,"m6i.large X 1
+r7i.xlarge X 2
+","m7i.xlarge X 2
+m7i.large X 1
+",1.0,1.0,456.4,367.92,-88.47999999999996
+37864,No,2674520,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,asia-southeast1,RAM,No,150,117,"c4-standard-2 X 1
+c4-highmem-4 X 1
+n2-standard-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",5.0,1.0,497.03,409.31,-87.71999999999997
+31656,No,2347818,Information,2075043,"Snocko Technologies Co., Ltd.",0013z00002OrFieAAF,AWS,ap-southeast-1,RAM,Yes,195,195,"c6i.4xlarge X 2
+m6i.large X 1
+","c8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,1232.24,1144.82,-87.42000000000007
+15858,No,1557110,Project 268898334539,1266680,NCSOFT,0013z00002LbT9VAAV,GCP,asia-southeast1,RAM,Yes,239,93,"n2-standard-8 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highcpu-8 X 2
+",1.0,1.0,787.34,700.09,-87.25
+37959,No,2677915,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,asia-southeast1,RAM,Yes,537,552,"c4-standard-2 X 1
+c4-highmem-4 X 6
+","c4-highmem-8 X 3
+",8.0,1.0,1496.11,1408.86,-87.25
+46468,No,2923423,Asurion - GCP,1825861,Asurion,0013z00002LZWT8AAP,GCP,us-east4,RAM,Yes,48,66,"c3-highcpu-4 X 3
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",9.0,2.0,372.57,285.76,-86.81
+39053,No,2707233,Wynd Labs,2428089,Wynd Labs,001N100000TlTkGIAV,AWS,us-east-1,RAM,Yes,195,195,"c7i.2xlarge X 3
+m7i.xlarge X 2
+","c8g.4xlarge X 2
+m7g.large X 1
+",1.0,1.0,1076.17,991.17,-85.00000000000011
+59166,No,3208566,Non-prod Ontario Health,2792326,Ontario Health,0013z00002Laa2lAAB,AWS,ca-central-1,RAM,No,93,120,"m6i.large X 1
+m7i.xlarge X 2
+","r8g.xlarge X 1
+m7g.large X 2
+",2.0,2.0,406.17,321.26,-84.91000000000003
+19368,No,1761231,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-east1,RAM,Yes,505,429,"c3d-highcpu-30 X 1
+c4-highcpu-24 X 2
+","c4-highcpu-24 X 3
+",20.0,1.0,2672.26,2588.04,-84.22000000000025
+37147,No,2636012,onlinesales.ai,817108,onlinesales.ai,0013z00002OBPxoAAH,GCP,europe-west1,RAM,Yes,267,189,"c4-standard-2 X 2
+c3-highmem-8 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",8.0,1.0,581.32,497.1,-84.22000000000003
+56137,No,3138474,Crefitech PRD,2733820,Crefisa,0013z00002LbGR8AAN,AWS,sa-east-1,RAM,Yes,39,41,"c8g.xlarge X 3
+","c8g.xlarge X 2
+m7g.large X 1
+",4.0,2.0,535.14,451.73,-83.40999999999997
+23406,No,1960426,Frescano Info tech Pvt Ltd,1056475,Frescano Info tech Pvt Ltd (Nextory),0013z00002Yu03UAAR,GCP,europe-north1,RAM,No,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",2.0,1.0,312.15,233.64,-78.50999999999999
+19402,No,1762020,Project 791555665545,1493273,Woolworths Group,0013z00002LbH5DAAV,GCP,australia-southeast1,RAM,Yes,365,407,"c3-standard-22 X 1
+n2-standard-2 X 2
+","c4-highmem-16 X 1
+n2-standard-2 X 1
+n4-standard-2 X 1
+",2.0,1.0,1212.8,1134.61,-78.19000000000005
+15119,No,1508398,Project 479330385169,1242759,Woolworths Group,0013z00002LbH5DAAV,GCP,australia-southeast1,RAM,Yes,365,407,"c3-standard-22 X 1
+n2-standard-2 X 2
+","c4-highmem-16 X 1
+n2-standard-2 X 1
+n4-standard-2 X 1
+",3.0,1.0,1212.8,1134.61,-78.19000000000005
+20042,No,1784483,Project 65032463974,1514813,Zeotap,0013z00002TLwZoAAL,GCP,europe-west1,RAM,No,111,78,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 2
+n2-standard-4 X 1
+",5.0,1.0,389.9,311.72,-78.17999999999995
+38691,No,2693851,AllMind AI,2421178,AllMind AI,001N100000R146xIAB,GCP,northamerica-northeast2,RAM,Yes,117,117,"c4-standard-2 X 1
+c4-highmem-4 X 1
+n2-standard-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",1.0,1.0,443.53,365.37,-78.15999999999997
+35961,No,2558581,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,europe-west1,RAM,No,74,41,"c4-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",5.0,1.0,311.72,233.64,-78.08000000000004
+54140,No,3088207,Zaaheda,2456652,Floqer,001N100000eHKRWIA4,GCP,northamerica-northeast2,RAM,Yes,1161,1131,"c4-highmem-24 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 3
+",1.0,1.0,2593.36,2515.35,-78.01000000000022
+31861,No,2357093,Aocredisgcpprod FID,1880496,IBM Aspera,001D00000248EWRIA2,GCP,us-west1,RAM,No,47,37,"n2-standard-2 X 1
+c3d-highcpu-4 X 2
+","c4-standard-2 X 3
+",1.0,1.0,289.79,212.16,-77.63000000000002
+38835,No,2698317,Signify WVX Prod,2332064,Signify,001N1000006sGu2IAE,AWS,eu-central-1,RAM,Yes,270,270,"r7i.xlarge X 3
+","r8g.xlarge X 3
+",8.0,1.0,699.06,622.5,-76.55999999999995
+41694,No,2818430,BRISKEN Cloud Services LLC,1766014,BRISKEN Cloud Services LLC,0013z00002yUK39AAG,AWS,eu-central-1,RAM,Yes,220,220,"m6i.large X 2
+r7i.2xlarge X 1
+","r8g.2xlarge X 1
+m7g.large X 2
+",2.0,1.0,633.93,557.77,-76.15999999999997
+20325,No,1799670,LogRocket,179906,LogRocket,0013z00002Lcd26AAB,GCP,us-central1,RAM,Yes,663,552,"c4-standard-2 X 1
+c4-highmem-4 X 2
+n2-highmem-8 X 2
+","c4-highmem-8 X 3
+",9.0,1.0,1216.8,1142.04,-74.75999999999999
+48785,No,2966476,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,46,41,"c3-highcpu-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",3.0,1.0,341.41,266.71,-74.70000000000005
+22874,No,1932051,Sony Pictures,1501836,Culver Max Entertainment (Sony India),0013z00002LdA3lAAF,AWS,ap-south-1,RAM,Yes,93,69,"m6i.large X 1
+m7i.xlarge X 2
+","m7i.xlarge X 1
+m7i.large X 2
+",2.0,1.0,383.39,309.67,-73.71999999999997
+17398,No,1652392,Yext GCP,1231007,Yext,0013z00002LZXddAAH,GCP,us-west1,RAM,Yes,267,189,"n2-standard-2 X 2
+n2-highmem-8 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,524.52,451.4,-73.12
+52080,No,3030788,Entain Gaming,2663666,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,Yes,91,93,"c7i.2xlarge X 2
+m6i.large X 1
+","c8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,637.35,564.47,-72.88
+32570,No,2383380,Adobe,2031006,Adobe,0013z00002LZVD9AAP,AWS,us-east-1,RAM,Yes,117,93,"m4.xlarge X 3
+","m7i.large X 1
+m4.xlarge X 2
+",1.0,1.0,438.0,365.58,-72.42000000000002
+32387,No,2378499,Adobe,2031006,Adobe,0013z00002LZVD9AAP,AWS,us-east-1,RAM,Yes,117,93,"m4.xlarge X 3
+","m7i.large X 1
+m4.xlarge X 2
+",1.0,1.0,438.0,365.58,-72.42000000000002
+41912,No,2826001,Oscilar Inc.,2305211,Oscilar,001N100000JP1afIAD,AWS,us-west-2,RAM,Yes,93,41,"m6i.large X 1
+m7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",6.0,2.0,364.42,292.47,-71.94999999999999
+37560,No,2659987,Clearstreet Prod,2307752,Clear Street,0013z00002oO7UQAA0,AWS,us-east-1,RAM,Yes,93,41,"m6i.large X 1
+m7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,364.42,292.47,-71.94999999999999
+41583,No,2814557,RD SAUDE,2459095,RD,0013z00002j1UAZAA2,AWS,us-east-1,RAM,Yes,93,41,"m6i.large X 1
+m7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,364.42,292.47,-71.94999999999999
+26494,No,2118607,Zee5,1777330,Zee Entertainment Enterprises Limited,0013z00002LaXSRAA3,GCP,asia-south1,RAM,Yes,239,87,"c3d-highmem-4 X 2
+c4-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",35.0,1.0,445.63,373.83,-71.80000000000001
+46469,No,2923425,Asurion - GCP,1825861,Asurion,0013z00002LZWT8AAP,GCP,us-east4,RAM,Yes,46,41,"c3-highcpu-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 3
+",1.0,1.0,283.85,212.16,-71.69000000000003
+18870,No,1743640,Playdemic,55952,Playdemic,001D0000021MpRiIAK,AWS,us-east-1,RAM,Yes,570,570,"r6i.2xlarge X 3
+","r8g.2xlarge X 3
+",21.0,1.0,1103.76,1032.09,-71.67000000000007
+12791,No,1351154,Thor,837881,"Snocko Technologies Co., Ltd.",0013z00002OrFieAAF,AWS,ap-southeast-1,RAM,Yes,195,93,"m6i.large X 1
+r6i.xlarge X 2
+","m7i.xlarge X 2
+m7i.large X 1
+",7.0,1.0,531.44,459.9,-71.54000000000008
+30876,No,2303988,Ulta Beauty Inc. - MIA Non-Prod,2923247,Ulta Beauty,0013z00002LZaqGAAT,GCP,us-central1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",7.0,1.0,283.64,212.16,-71.47999999999999
+27208,No,2148640,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,283.64,212.16,-71.47999999999999
+30126,No,2271605,Highnote,1986819,Highnote Platform,0013z00002hRbtTAAS,GCP,us-central1,RAM,Yes,78,37,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",3.0,1.0,283.64,212.16,-71.47999999999999
+36391,No,2587077,Legend Labs Inc.,2328925,"Legend Labs, Inc.",001N100000QdLbuIAF,GCP,us-central1,RAM,No,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,283.64,212.16,-71.47999999999999
+24422,No,2020776,Ulta Beauty Inc. - MIA Non-Prod,2923247,Ulta Beauty,0013z00002LZaqGAAT,GCP,us-central1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",7.0,1.0,283.64,212.16,-71.47999999999999
+30883,No,2304084,Ulta Beauty Inc. - MIA Stress,2918892,Ulta Beauty,0013z00002LZaqGAAT,GCP,us-central1,RAM,Yes,78,41,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,283.64,212.16,-71.47999999999999
+36106,No,2567787,Oscilar Inc.,2305211,Oscilar,001N100000JP1afIAD,AWS,us-east-2,RAM,No,219,195,"r8g.xlarge X 2
+m8g.xlarge X 1
+","r8g.xlarge X 2
+m7g.large X 1
+",17.0,1.0,475.09,403.61,-71.47999999999996
+36453,No,2589555,99minutos,1251897,99minutos,0013z00002hSnvLAAS,GCP,us-central1,RAM,Yes,99,66,"c4-standard-4 X 1
+c4-standard-2 X 1
+n2-standard-4 X 1
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",9.0,2.0,356.86,285.76,-71.10000000000002
+34396,No,2457277,Highnote,1986819,Highnote Platform,0013z00002hRbtTAAS,GCP,us-central1,RAM,Yes,78,37,"c4-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",3.0,1.0,283.26,212.16,-71.1
+23458,No,1964932,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,No,74,41,"c4-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-2 X 3
+",2.0,1.0,283.26,212.16,-71.1
+17748,No,1674059,Chris,1381449,Vonage,0013z00002LZbHIAA1,AWS,ap-southeast-1,RAM,Yes,395,395,"r6i.2xlarge X 2
+m5.large X 1
+","r8g.2xlarge X 2
+m7g.large X 1
+",4.0,1.0,975.28,904.44,-70.83999999999992
+39448,No,2722573,deployment,1410906,Pluang (PT Bumi Santosa Cemerlang),0013z00002eavgNAAQ,AWS,ap-southeast-3,RAM,Yes,395,395,"m6i.large X 1
+r5.2xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,975.28,904.44,-70.83999999999992
+17749,No,1674060,Chris,1381449,Vonage,0013z00002LZbHIAA1,AWS,ap-southeast-2,RAM,Yes,395,395,"r6i.2xlarge X 2
+m5.large X 1
+","r8g.2xlarge X 2
+m7g.large X 1
+",4.0,1.0,969.44,899.06,-70.38000000000011
+32126,No,2367073,Enphase Energy Inc,2052357,Enphase Energy,0013z00002lZEkMAAW,AWS,us-east-1,RAM,Yes,168,195,"m6i.xlarge X 2
+r7i.xlarge X 1
+","r8g.xlarge X 2
+m7g.large X 1
+",41.0,1.0,473.48,403.61,-69.87
+26248,No,2104229,Asurion,1822498,Asurion,0013z00002LZWT8AAP,AWS,us-east-1,RAM,Yes,420,420,"m6i.large X 2
+r6i.4xlarge X 1
+","r8g.4xlarge X 1
+m7g.large X 2
+",1.0,1.0,876.0,807.21,-68.78999999999996
+24539,No,2029119,Brad,1706202,Ricoh Europe,0013z00002yUzPcAAK,GCP,europe-west1,RAM,Yes,105,66,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",2.0,1.0,383.1,314.68,-68.42000000000002
+31342,No,2328622,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,75,41,"n2-standard-2 X 2
+n1-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,280.55,212.16,-68.39000000000001
+19857,No,1776938,Project 378344427857,1033720,Flinks,0013z00002XQDEHAA5,GCP,us-central1,RAM,No,75,41,"n2-standard-2 X 2
+n1-standard-4 X 1
+","c4-standard-2 X 3
+",1.0,1.0,280.55,212.16,-68.39000000000001
+31881,No,2357183,Aoc Redis Prod,1692869,IBM,0013z00002LZXPfAAP,AWS,eu-west-2,RAM,Yes,395,395,"m6i.large X 1
+r6i.2xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,945.35,877.05,-68.30000000000007
+20404,No,1802422,Project 882053204606,1529596,Labelbox,0013z00002OrFVuAAN,GCP,us-central1,RAM,Yes,75,41,"c4-standard-2 X 2
+n1-standard-4 X 1
+","c4-standard-2 X 3
+",5.0,1.0,280.17,212.16,-68.01000000000002
+8645,No,1126519,HackerRank (494366),494366,Hackerrank (IN),001N100000EF3bqIAD,AWS,us-east-1,RAM,Yes,375,395,"m6i.large X 1
+r7i.xlarge X 1
+r6i.xlarge X 3
+","r8g.2xlarge X 2
+m7g.large X 1
+",8.0,1.0,815.12,747.63,-67.49000000000001
+25196,No,2056199,windtre-gfk-prod,1779918,Wind Tre,0013z00002La7wyAAB,GCP,europe-west3,RAM,Yes,459,371,"c4-standard-2 X 1
+n1-standard-16 X 2
+","c4-standard-16 X 2
+c4-standard-2 X 1
+",33.0,1.0,1513.2,1446.0,-67.20000000000005
+44014,No,2875857,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,93,93,"c7i.2xlarge X 2
+m6i.large X 1
+","c8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,591.3,525.37,-65.92999999999995
+22422,No,1906991,Clickspace Interactive Inc.,1631986,Clickspace Interactive Inc.,0013z00002tMYmBAAW,GCP,us-central1,RAM,No,142,87,"n2-standard-8 X 1
+c4-standard-2 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",4.0,1.0,425.09,359.36,-65.72999999999996
+35302,No,2515443,British Airways/IAG (Main Account),533752,British Airways,0013z00002LaC36AAF,AWS,eu-west-1,RAM,Yes,395,395,"m6i.large X 1
+r6i.2xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,901.55,836.37,-65.17999999999995
+36638,No,2601193,Openprovider,2319921,Hosting Concepts,001N100000ZNnIqIAL,GCP,europe-west4,RAM,Yes,46,41,"c3-highcpu-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 3
+",1.0,1.0,286.39,222.66,-63.72999999999999
+52085,No,3030816,Entain Gitlab,2703919,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-central-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,549.99,486.39,-63.60000000000002
+48438,No,2960353,Blacksmith,2529785,Blacksmith SH,001N100000MQX6wIAH,AWS,eu-central-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,549.99,486.39,-63.60000000000002
+21583,No,1862904,Cheq,1586331,Cheq,0013z00002rwC48AAE,GCP,asia-south1,RAM,Yes,267,214,"c4-standard-2 X 2
+n2-highmem-8 X 1
+","c4-highmem-8 X 1
+c4-standard-2 X 2
+",1.0,1.0,606.69,543.18,-63.510000000000105
+44070,No,2876671,Simpplr,2456934,Simpplr India,0013z00002edNr5AAE,AWS,us-west-2,RAM,Yes,270,270,"r7i.xlarge X 3
+","r8g.xlarge X 3
+",1.0,1.0,579.48,516.06,-63.42000000000007
+49297,No,2976655,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,220,220,"m6i.large X 2
+r7i.2xlarge X 1
+","r8g.2xlarge X 1
+m7g.large X 2
+",1.0,1.0,526.48,463.17,-63.31
+52692,No,3046020,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,220,220,"m6i.large X 2
+r7i.2xlarge X 1
+","r8g.2xlarge X 1
+m7g.large X 2
+",1.0,1.0,526.48,463.17,-63.31
+52966,No,3055219,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,sa-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,513.33,451.73,-61.60000000000002
+23463,No,1964973,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,No,48,93,"n2-highcpu-8 X 3
+","c4-standard-2 X 1
+c4-highcpu-8 X 2
+",2.0,1.0,628.08,567.48,-60.60000000000002
+21067,No,1836343,Rishav,1448100,Crex,001N100000UvNzVIAV,GCP,asia-south2,RAM,Yes,144,108,"n2-standard-4 X 3
+","c4-standard-4 X 3
+",3.0,1.0,510.96,450.39,-60.56999999999999
+44343,No,2880040,Tri Adi Bersama,2503751,Anteraja,0013z00002VlQOoAAN,AWS,ap-southeast-1,RAM,No,117,117,"m7i.xlarge X 3
+","m8g.xlarge X 3
+",1.0,1.0,551.88,491.43,-60.44999999999999
+44344,No,2880056,Tri Adi Bersama,2503751,Anteraja,0013z00002VlQOoAAN,AWS,ap-southeast-1,RAM,No,117,117,"m7i.xlarge X 3
+","m8g.xlarge X 3
+",1.0,1.0,551.88,491.43,-60.44999999999999
+44739,No,2891351,GLI,1743590,GLI (Alfagift),0013z00002lZDjQAAW,GCP,asia-southeast1,RAM,No,365,407,"c3-standard-22 X 1
+n2-standard-2 X 2
+","c4-highmem-16 X 1
+c4-standard-2 X 2
+",2.0,1.0,1173.73,1113.75,-59.98000000000002
+36927,No,2618207,Ankit,2345375,Suraasa,0013z00002f1zAVAAY,GCP,asia-south1,RAM,No,272,108,"c3d-highmem-4 X 2
+c3d-standard-4 X 1
+","c4-standard-4 X 3
+",26.0,1.0,509.97,450.39,-59.58000000000004
+37638,No,2663389,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,us-east4,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,510.59,451.4,-59.19
+41070,No,2791500,Calendly,902497,Calendly,0013z00002LcdUnAAJ,GCP,us-east4,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",17.0,1.0,510.59,451.4,-59.19
+49465,No,2980304,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,europe-west1,RAM,Yes,46,41,"c3-highcpu-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 3
+",1.0,1.0,292.7,233.64,-59.06
+24299,No,2010844,Yext GCP,1231007,Yext,0013z00002LZXddAAH,GCP,europe-west1,RAM,Yes,46,41,"c3-highcpu-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 3
+",1.0,1.0,292.7,233.64,-59.06
+13051,No,1369275,Thor,837881,"Snocko Technologies Co., Ltd.",0013z00002OrFieAAF,AWS,ap-south-1,RAM,Yes,93,69,"m6i.xlarge X 2
+m6i.large X 1
+","m7i.xlarge X 1
+m7i.large X 2
+",5.0,1.0,368.65,309.67,-58.97999999999996
+39527,No,2725804,Rui,2166487,Darwin,001N100000VDVp0IAH,GCP,europe-west1,RAM,No,63,66,"c4-standard-4 X 1
+c3-highcpu-4 X 1
+c4-standard-2 X 1
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",2.0,1.0,373.54,314.68,-58.860000000000014
+26267,No,2105085,Asurion,1822498,Asurion,0013z00002LZWT8AAP,AWS,us-east-1,RAM,Yes,395,395,"r6i.2xlarge X 2
+m5.large X 1
+","r8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,805.92,747.63,-58.289999999999964
+27586,No,2169904,Valvoline,1897459,Valvoline,0013z00002LZZg9AAH,AWS,us-east-1,RAM,Yes,395,395,"r6i.2xlarge X 2
+m5.large X 1
+","r8g.2xlarge X 2
+m7g.large X 1
+",3.0,1.0,805.92,747.63,-58.289999999999964
+30719,No,2296910,BRISKEN Cloud Services LLC,1766014,BRISKEN Cloud Services LLC,0013z00002yUK39AAG,AWS,us-east-1,RAM,Yes,395,395,"m6i.large X 1
+r6i.2xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",4.0,1.0,805.92,747.63,-58.289999999999964
+17746,No,1674055,Chris,1381449,Vonage,0013z00002LZbHIAA1,AWS,us-west-2,RAM,Yes,395,395,"r6i.2xlarge X 2
+m5.large X 1
+","r8g.2xlarge X 2
+m7g.large X 1
+",4.0,1.0,805.92,747.63,-58.289999999999964
+17745,No,1674054,Chris,1381449,Vonage,0013z00002LZbHIAA1,AWS,us-east-1,RAM,Yes,395,395,"r6i.2xlarge X 2
+m5.large X 1
+","r8g.2xlarge X 2
+m7g.large X 1
+",5.0,1.0,805.92,747.63,-58.289999999999964
+33537,No,2421449,Travel and Leisure Co,2174564,Travel + Leisure,0013z00002rejN1AAI,AWS,us-west-2,RAM,No,395,395,"m6i.large X 1
+r6i.2xlarge X 2
+","r8g.2xlarge X 2
+m7g.large X 1
+",3.0,1.0,805.92,747.63,-58.289999999999964
+34440,No,2459920,Travel and Leisure Co,2174564,Travel + Leisure,0013z00002rejN1AAI,AWS,us-west-2,RAM,Yes,375,395,"m6i.large X 1
+r6i.xlarge X 4
+","r8g.2xlarge X 2
+m7g.large X 1
+",2.0,1.0,805.92,747.63,-58.289999999999964
+34291,No,2450337,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,us-west-2,RAM,Yes,93,41,"m6i.xlarge X 2
+m6i.large X 1
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,350.4,292.47,-57.92999999999995
+34290,No,2450336,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,us-east-1,RAM,Yes,93,41,"m6i.xlarge X 2
+m6i.large X 1
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,350.4,292.47,-57.92999999999995
+61324,No,3256533,Midland Credit Management Inc,2787571,mcmcg,001Tl00000aJz9gIAC,AWS,us-east-1,RAM,No,67,69,"c8g.xlarge X 1
+m7g.large X 1
+m8g.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",2.0,1.0,307.07,250.19,-56.879999999999995
+21514,No,1859156,Impact Solutions GmbH,1585527,Impact Solutions,0013z00002qs1cQAAQ,GCP,europe-west6,RAM,Yes,246,183,"n2-standard-2 X 1
+c4-highmem-4 X 1
+n2-standard-4 X 3
+","c4-standard-8 X 2
+n4-standard-2 X 1
+",6.0,1.0,899.4,842.91,-56.49000000000001
+41335,No,2804132,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,46,41,"c3-highcpu-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 3
+",1.0,1.0,266.01,212.16,-53.849999999999994
+42673,No,2844916,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,46,41,"c3-highcpu-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 3
+",1.0,1.0,266.01,212.16,-53.849999999999994
+42714,No,2846036,Garrett,2536919,KovaaK Games,001N100000WMi02IAD,GCP,us-central1,RAM,No,604,603,"c3-highcpu-4 X 1
+c4-highmem-24 X 1
+n2-standard-2 X 1
+","c4-highmem-24 X 1
+c4-standard-2 X 2
+",2.0,1.0,1337.14,1283.48,-53.66000000000008
+49509,No,2980914,Dev,2674754,Alteryx Inc,0013z00002LZWaxAAH,GCP,us-east4,RAM,Yes,46,41,"c3-highcpu-4 X 1
+c4-standard-2 X 2
+","c4-standard-2 X 3
+",2.0,1.0,265.63,212.16,-53.47
+49248,No,2975708,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,120,120,"m6i.large X 2
+m7i.2xlarge X 1
+","m7g.large X 2
+m8g.2xlarge X 1
+",1.0,1.0,434.5,381.24,-53.25999999999999
+52693,No,3046021,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,120,120,"m6i.large X 2
+m7i.2xlarge X 1
+","m7g.large X 2
+m8g.2xlarge X 1
+",1.0,1.0,434.5,381.24,-53.25999999999999
+27838,No,2184546,Project 252263813640,1915116,COLOPL,0013z00002OroXnAAJ,GCP,us-west1,RAM,Yes,144,39,"n2-standard-4 X 3
+","c4-highcpu-4 X 3
+",2.0,1.0,425.46,372.57,-52.889999999999986
+40133,No,2752092,RD SAUDE,2459095,RD,0013z00002j1UAZAA2,AWS,us-east-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,456.4,403.61,-52.789999999999964
+41639,No,2816581,RD SAUDE,2459095,RD,0013z00002j1UAZAA2,AWS,us-east-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",2.0,1.0,456.4,403.61,-52.789999999999964
+39038,No,2706600,Clearstreet Prod,2307752,Clear Street,0013z00002oO7UQAA0,AWS,us-east-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",3.0,1.0,456.4,403.61,-52.789999999999964
+44018,No,2875862,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,456.4,403.61,-52.789999999999964
+30499,No,2288044,Omaha Steaks,1761559,"Omaha Steaks International, Inc.",0013z00002LZZDUAA5,AWS,us-east-1,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,456.4,403.61,-52.789999999999964
+34886,No,2487128,Freshly Commerce Inc.,1174431,Freshly Commerce Inc.,0013z00002fneV5AAI,AWS,us-east-1,RAM,No,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",2.0,1.0,456.4,403.61,-52.789999999999964
+50602,No,3002253,Tata Communications,2693106,SOLUTIONS INFINI TECHNOLOGIES(INDIA) PRIVATE LIMITED,001N100000XV4sNIAT,AWS,us-west-2,RAM,Yes,195,195,"m6i.large X 1
+r7i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,456.4,403.61,-52.789999999999964
+33385,No,2415584,socar,1864854,SOCAR lnc.,0013z00002tObfbAAC,AWS,ap-northeast-2,RAM,No,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",7.0,1.0,447.92,395.42,-52.5
+24478,No,2025209,Groww,2694800,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,425.8,373.83,-51.97000000000003
+29800,No,2258692,Zee5,1777330,Zee Entertainment Enterprises Limited,0013z00002LaXSRAA3,GCP,asia-south1,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",30.0,1.0,425.8,373.83,-51.97000000000003
+23510,No,1967430,Groww,2694817,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",4.0,1.0,425.8,373.83,-51.97000000000003
+25494,No,2072585,Zee5,1777330,Zee Entertainment Enterprises Limited,0013z00002LaXSRAA3,GCP,asia-south1,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",28.0,1.0,425.8,373.83,-51.97000000000003
+30731,No,2297501,Groww,2694825,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",3.0,1.0,425.8,373.83,-51.97000000000003
+43589,No,2865236,Tri Adi Bersama,2503751,Anteraja,0013z00002VlQOoAAN,AWS,ap-southeast-1,RAM,No,120,120,"m6i.large X 2
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",1.0,1.0,408.22,356.42,-51.80000000000001
+56151,No,3138859,Tri Adi Bersama,2503751,Anteraja,0013z00002VlQOoAAN,AWS,ap-southeast-1,RAM,No,120,120,"m6i.large X 2
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",1.0,1.0,408.22,356.42,-51.80000000000001
+51420,No,3017849,Entain Gitlab,2703919,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-central-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,436.53,385.41,-51.11999999999995
+39051,No,2707195,Samuel Rios,2327281,Cactus Gaming,001N100000Ns4hLIAR,AWS,eu-central-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",6.0,1.0,436.53,385.41,-51.11999999999995
+53288,No,3063807,Muthu,2417200,JoyRide Philippines,001N100000PvmHgIAJ,AWS,ap-northeast-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,418.58,369.12,-49.45999999999998
+39688,No,2733333,Oscilar Inc.,2305211,Oscilar,001N100000JP1afIAD,AWS,eu-west-2,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",7.0,1.0,421.35,372.01,-49.34000000000003
+60110,No,3230302,Payu Payments Pvt ltd,2539604,PAYU PAYMENTS PRIVATE LIMITED,0013z00002MFSb6AAH,AWS,ap-south-1,RAM,Yes,71,41,"c8g.xlarge X 1
+m7g.large X 4
+","c8g.xlarge X 2
+m7g.large X 1
+",2.0,2.0,249.05,200.18,-48.870000000000005
+26863,No,2133947,Cambly,530079,Cambly,0013z00002LcceZAAR,AWS,us-east-1,RAM,Yes,117,117,"m7i.xlarge X 3
+","m8g.xlarge X 3
+",4.0,1.0,441.51,393.15,-48.360000000000014
+20217,No,1794017,PT. Farm,323189,Mondraw,0013z00002OrFBfAAN,AWS,us-west-2,RAM,Yes,117,117,"m7i.xlarge X 3
+","m8g.xlarge X 3
+",2.0,1.0,441.51,393.15,-48.360000000000014
+31347,No,2328757,Enphase Energy Inc,2052357,Enphase Energy,0013z00002lZEkMAAW,AWS,us-east-1,RAM,Yes,117,117,"m7i.xlarge X 3
+","m8g.xlarge X 3
+",42.0,1.0,441.51,393.15,-48.360000000000014
+31929,No,2358886,Aocredis Dev,1692831,IBM,0013z00002LZXPfAAP,AWS,us-east-1,RAM,Yes,117,117,"m7i.xlarge X 3
+","m8g.xlarge X 3
+",2.0,1.0,441.51,393.15,-48.360000000000014
+26629,No,2123906,Splitit USA Inc.,1554198,Split it,0013z00002XRPmKAAX,AWS,us-east-1,RAM,Yes,117,117,"m7i.xlarge X 3
+","m8g.xlarge X 3
+",3.0,1.0,441.51,393.15,-48.360000000000014
+51081,No,3011290,Entain Gaming,2663666,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,406.17,358.55,-47.620000000000005
+28414,No,2207828,Hung,1944447,One Click LCA,001N1000003WLSfIAO,AWS,eu-west-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,406.17,358.55,-47.620000000000005
+32429,No,2379522,CelcomDigi-CRM,2129803,Celcomdigi Berhad,001N100000A5jRuIAJ,AWS,ap-southeast-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",3.0,1.0,359.16,312.73,-46.43000000000001
+47056,No,2934251,Tri Adi Bersama,2503751,Anteraja,0013z00002VlQOoAAN,AWS,ap-southeast-1,RAM,No,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,359.16,312.73,-46.43000000000001
+34571,No,2468824,BuildASign,1533261,BuildASign.com,0013z00002LZaZVAA1,AWS,us-east-1,RAM,Yes,93,93,"m7i.xlarge X 2
+m7i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",23.0,3.0,367.92,321.67,-46.25
+32382,No,2378155,Rettermobile,642966,Retter.io,0013z00002KMEcFAAX,AWS,eu-west-1,RAM,No,93,93,"m6i.large X 1
+c6i.2xlarge X 2
+","c8g.2xlarge X 2
+m7g.large X 1
+",1.0,1.0,610.71,564.47,-46.24000000000001
+17516,No,1659129,Vonage America LLC,734153,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,93,93,"m5.large X 1
+c6i.2xlarge X 2
+","c8g.2xlarge X 2
+m7g.large X 1
+",6.0,1.0,610.71,564.47,-46.24000000000001
+55313,No,3119103,Hensa ,2627497,xendit,0013z00002pkcgYAAQ,AWS,ap-southeast-3,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",5.0,2.0,388.06,342.02,-46.04000000000002
+53398,No,3066159,Muthu,2417200,JoyRide Philippines,001N100000PvmHgIAJ,AWS,ap-southeast-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,388.06,342.04,-46.01999999999998
+47638,No,2944635,Wizard,2622421,Bit-Wizards,0013z00002LcdWJAAZ,GCP,us-central1,RAM,No,117,66,"c4-standard-2 X 2
+c4-highmem-4 X 1
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",2.0,1.0,331.78,285.76,-46.01999999999998
+43824,No,2871058,T2P,2517545,T2P Co.,0013z00002vX9ydAAC,AWS,ap-southeast-7,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,387.2,341.79,-45.40999999999997
+54495,No,3099811,Bithumb-Redis-Prod,2773771,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,380.48,335.32,-45.160000000000025
+54500,No,3099822,Bithumb-Redis-Prod,2773771,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,380.48,335.32,-45.160000000000025
+54494,No,3099802,Bithumb-Redis-Prod,2773771,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",2.0,2.0,380.48,335.32,-45.160000000000025
+54498,No,3099818,Bithumb-Redis-Prod,2773771,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,380.48,335.32,-45.160000000000025
+54497,No,3099817,Bithumb-Redis-Prod,2773771,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",2.0,2.0,380.48,335.32,-45.160000000000025
+49395,No,2978575,OVP Prod,2553338,Sky,0013z00002Lq6RnAAJ,AWS,eu-central-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,381.35,336.23,-45.120000000000005
+49394,No,2978574,OVP Prod,2553338,Sky,0013z00002Lq6RnAAJ,AWS,eu-central-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,381.35,336.23,-45.120000000000005
+49370,No,2978284,OVP Prod,2553338,Sky,0013z00002Lq6RnAAJ,AWS,eu-central-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,381.35,336.23,-45.120000000000005
+57862,No,3177456,Samuel Rios,2327281,Cactus Gaming,001N100000Ns4hLIAR,AWS,eu-central-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,381.35,336.23,-45.120000000000005
+56640,No,3150926,Derek,2822581,MatrixSentry,001Tl00000bGTvHIAW,GCP,us-central1,RAM,Yes,39,37,"c4-highcpu-4 X 1
+n4-standard-2 X 2
+","c4-standard-2 X 3
+",5.0,2.0,256.61,212.16,-44.45000000000002
+24477,No,2025180,Groww,2694800,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,78,66,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",1.0,1.0,340.64,297.27,-43.370000000000005
+23880,No,1985035,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,105,41,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-highcpu-4 X 2
+n4-standard-2 X 1
+",1.0,1.0,446.88,404.03,-42.85000000000002
+48820,No,2967019,OVP Prod,2553338,Sky,0013z00002Lq6RnAAJ,AWS,us-east-2,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+44069,No,2876657,Simpplr,2456934,Simpplr India,0013z00002edNr5AAE,AWS,us-west-2,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+57313,No,3165506,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+50940,No,3008493,Wynd Labs,2428089,Wynd Labs,001N100000TlTkGIAV,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+49853,No,2987365,Pixlee,11951,Emplifi,0013z00002LcpyBAAR,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+52094,No,3030869,i360,259572,i360,0013z00002OrFRIAA3,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+44015,No,2875859,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+48821,No,2967020,OVP Prod,2553338,Sky,0013z00002Lq6RnAAJ,AWS,us-west-2,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+44019,No,2875863,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+44017,No,2875861,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+52087,No,3030859,i360,259572,i360,0013z00002OrFRIAA3,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+49578,No,2982243,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,364.42,321.67,-42.75
+32742,No,2390830,Gallabox,1438318,Gallabox,0013z00002nDD4yAAG,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,364.42,321.67,-42.75
+52095,No,3030871,i360,259572,i360,0013z00002OrFRIAA3,AWS,us-east-1,RAM,Yes,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",12.0,1.0,364.42,321.67,-42.75
+37332,No,2646791,Trilogy,2354523,Trilogy,0013z00002LcrbjAAB,AWS,us-east-1,RAM,No,93,93,"m6i.large X 1
+m7i.xlarge X 2
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,364.42,321.67,-42.75
+44418,No,2881458,Tri Adi Bersama,2503751,Anteraja,0013z00002VlQOoAAN,AWS,ap-southeast-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,325.43,282.71,-42.72000000000003
+57106,No,3161030,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,eu-west-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,357.73,315.45,-42.28000000000003
+37008,No,2627126,Gizmo,2144324,Gizmo,001N100000RIOXQIA5,AWS,us-east-1,RAM,Yes,120,120,"m6i.large X 2
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",1.0,1.0,333.32,291.16,-42.15999999999997
+43002,No,2852542,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,120,120,"m6i.large X 2
+r7i.xlarge X 1
+","r8g.xlarge X 1
+m7g.large X 2
+",1.0,1.0,333.32,291.16,-42.15999999999997
+54496,No,3099813,Bithumb-Redis-Prod,2773771,Bithumb,0013z00002tOxILAA0,AWS,ap-northeast-2,RAM,Yes,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,319.45,277.49,-41.95999999999998
+31884,No,2357191,Aoc Redis Prod,1692869,IBM,0013z00002LZXPfAAP,AWS,ap-southeast-2,RAM,Yes,195,195,"m5.large X 1
+r6i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,528.52,486.76,-41.75999999999999
+33339,No,2414282,Invoca,2183364,Invoca,0013z00002LcubtAAB,AWS,eu-central-1,RAM,Yes,195,195,"m6i.large X 1
+r6i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,527.79,486.39,-41.39999999999998
+44886,No,2894321,Simpplr,2456934,Simpplr India,0013z00002edNr5AAE,AWS,ca-central-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,320.25,278.95,-41.30000000000001
+44885,No,2894320,Simpplr,2456934,Simpplr India,0013z00002edNr5AAE,AWS,ca-central-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,320.25,278.95,-41.30000000000001
+15615,No,1540758,Project 366602384728,1233522,SEMrush,0013z00002LZcmIAAT,GCP,us-east4,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,399.17,359.36,-39.81
+16172,No,1575230,Project 268898334539,1266680,NCSOFT,0013z00002LbT9VAAV,GCP,us-east4,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,399.17,359.36,-39.81
+9956,No,1193273,Lightstream,866596,Xsolla,0013z00002LcuECAAZ,GCP,us-east4,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,399.17,359.36,-39.81
+31392,No,2332778,Ravi,2086973,"Sutherland Global Services, Inc.",0013z00002LZXQxAAP,GCP,us-east4,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",5.0,1.0,399.17,359.36,-39.81
+10749,No,1242088,Project 895966665216,933230,Meya.ai,0013z00002OrFX8AAN,GCP,us-east4,RAM,Yes,111,87,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,399.17,359.36,-39.81
+57864,No,3177459,Samuel Rios,2327281,Cactus Gaming,001N100000Ns4hLIAR,AWS,us-east-2,RAM,No,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,291.65,-39.05000000000001
+45015,No,2897156,British Airways/IAG (Main Account),533752,British Airways,0013z00002LaC36AAF,AWS,eu-west-1,RAM,Yes,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,296.03,257.37,-38.65999999999997
+58200,No,3184637,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,296.03,257.37,-38.65999999999997
+56576,No,3149389,Player Experience,2663651,Entain Operations Limited,001D000002C2vRoIAJ,AWS,eu-west-1,RAM,No,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,296.03,257.37,-38.65999999999997
+25270,No,2061903,British Airways/IAG (Main Account),533752,British Airways,0013z00002LaC36AAF,AWS,eu-west-1,RAM,Yes,195,195,"m6i.large X 1
+r6i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,489.83,451.41,-38.41999999999996
+25227,No,2058977,John,1788117,Cavli Wireless,0013z00002xdQRTAA2,AWS,eu-west-1,RAM,Yes,195,195,"m5.large X 1
+r6i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",2.0,1.0,489.83,451.41,-38.41999999999996
+40142,No,2752608,Witbooking,1293740,Witbooking,0013z00002QPxLZAA1,AWS,eu-west-1,RAM,Yes,195,195,"m6i.large X 1
+r6i.xlarge X 2
+","r8g.xlarge X 2
+m7g.large X 1
+",3.0,1.0,489.83,451.41,-38.41999999999996
+59421,No,3214918,Pratyush,2728942,Hevo Data,0013z00002OsNzeAAF,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+53411,No,3066453,Fingerprint,2085591,Fingerprint,001N100000EF43sIAD,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+44409,No,2881354,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+47945,No,2950875,Redis,2306742,Dealer-FX,001D000001xjq1bIAA,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+54560,No,3101406,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+41536,No,2812469,Vetcove,2228666,Vetcove,0013z00002NOy6vAAD,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",2.0,2.0,330.7,292.47,-38.22999999999996
+34921,No,2489721,Theorem Reach,340162,Theorem Reach,0013z00002OrFk4AAF,AWS,us-east-1,RAM,No,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",2.0,1.0,330.7,292.47,-38.22999999999996
+28138,No,2196324,Port,1422401,Alltra,0013z00002lYq4oAAC,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,1.0,330.7,292.47,-38.22999999999996
+41645,No,2816633,RD SAUDE,2459095,RD,0013z00002j1UAZAA2,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+58995,No,3203557,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+57139,No,3161742,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+44574,No,2886373,FEI Systems,2248672,FEi Systems,0013z00002Lcjy8AAB,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",2.0,2.0,330.7,292.47,-38.22999999999996
+57483,No,3169118,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+46982,No,2932903,AutoFi,1175050,AutoFi,001D0000028beswIAA,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+56773,No,3153647,Ihor,2826581,skinnyrx,001Tl00000ba4svIAA,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+57317,No,3165570,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+56175,No,3139522,Ajith,2549506,Aureus Academy,001N1000001H9RLIA0,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+57221,No,3163384,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+54045,No,3085328,Big Colony,1442692,Plein Air,0013z00002mTIdNAAW,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+57479,No,3169067,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+57310,No,3165456,Redis,2440785,Revenera,0013z00002LZasDAAT,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,330.7,292.47,-38.22999999999996
+22879,No,1932482,LivePerson VoiceCore APAC,2627073,"LivePerson, Inc.",0013z00002LZb1UAAT,GCP,australia-southeast1,RAM,Yes,105,111,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c3-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,494.19,456.23,-37.95999999999998
+49299,No,2976657,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+56113,No,3137878,Zoominfo-AWS,2762031,ZoomInfo,0013z00002LZY1oAAH,AWS,us-east-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,2.0,287.33,250.19,-37.139999999999986
+49247,No,2975707,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+42997,No,2852503,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,2.0,287.33,250.19,-37.139999999999986
+47981,No,2951608,BRISKEN Cloud Services LLC,1766014,BRISKEN Cloud Services LLC,0013z00002yUK39AAG,AWS,us-east-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",4.0,2.0,287.33,250.19,-37.139999999999986
+50376,No,2997803,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+52691,No,3046019,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+43003,No,2852543,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+52688,No,3046016,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+34412,No,2458960,Alex,1882572,flowgpt,001N100000CS8tNIAT,AWS,us-east-2,RAM,No,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+49253,No,2975715,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+52694,No,3046022,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+43004,No,2852544,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,2.0,287.33,250.19,-37.139999999999986
+43001,No,2852541,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,2.0,287.33,250.19,-37.139999999999986
+49252,No,2975714,Production-alfabet,2564793,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+52690,No,3046018,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+52687,No,3046014,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-west-2,RAM,Yes,69,69,"m6i.large X 2
+m7i.xlarge X 1
+","m7g.large X 2
+m8g.xlarge X 1
+",1.0,1.0,287.33,250.19,-37.139999999999986
+22434,No,1907951,Moneytree KK,1145666,Moneytree KK,0013z00002OrFXQAA3,AWS,ap-northeast-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m5.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",9.0,2.0,452.6,415.48,-37.120000000000005
+50533,No,3000877,FinitiOne,2692150,finitiOne,0013z00002wpPMvAAM,AWS,il-central-1,RAM,Yes,41,41,"m6i.large X 3
+","m7g.large X 3
+",3.0,1.0,246.06,209.16,-36.900000000000006
+33061,No,2402838,Nayax,2094075,Nayax,001N100000EF3SjIAL,AWS,ap-southeast-4,RAM,No,93,93,"m5.xlarge X 2
+m5.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,438.0,402.08,-35.920000000000016
+22272,No,1897729,Sportskeeda,1544471,Sportskeeda (Absolute Sports Private Limited),0013z00002qs2gtAAA,AWS,ap-southeast-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,438.0,402.08,-35.920000000000016
+23829,No,1982372,Filtered Inc.,1110410,Filtered Inc.,0013z00002dt38WAAQ,GCP,us-central1,RAM,Yes,111,41,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",2.0,1.0,354.55,319.1,-35.44999999999999
+38381,No,2688366,Shorebird,1855689,Shorebird,001N1000001g91YIAQ,GCP,us-central1,RAM,Yes,111,41,"n2-standard-2 X 1
+n2-standard-4 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",2.0,1.0,354.55,319.1,-35.44999999999999
+41646,No,2816655,RD SAUDE,2459095,RD,0013z00002j1UAZAA2,AWS,us-east-1,RAM,Yes,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,270.47,235.59,-34.880000000000024
+49880,No,2987692,i360,259572,i360,0013z00002OrFRIAA3,AWS,us-east-1,RAM,Yes,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",3.0,2.0,270.47,235.59,-34.880000000000024
+41641,No,2816603,RD SAUDE,2459095,RD,0013z00002j1UAZAA2,AWS,us-east-1,RAM,Yes,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,270.47,235.59,-34.880000000000024
+48328,No,2958223,Staging-Alfabet,2480764,Alfabet,001N1000008XzEcIAK,AWS,us-east-1,RAM,Yes,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,270.47,235.59,-34.880000000000024
+49882,No,2987694,i360,259572,i360,0013z00002OrFRIAA3,AWS,us-east-1,RAM,Yes,43,43,"m6i.large X 2
+c7i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,270.47,235.59,-34.880000000000024
+50900,No,3007943,Groww,2723235,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,46,41,"n2-standard-2 X 3
+","c4-standard-2 X 3
+",2.0,1.0,255.48,220.71,-34.76999999999998
+20172,No,1791055,AspirEDU,173222,AspirEDU,0013z00002OrFEaAAN,AWS,ap-southeast-2,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,411.72,377.56,-34.160000000000025
+37574,No,2660733,Ventrilo.ai,2354642,Ventrilo.ai,001N1000008ZmtGIAS,GCP,us-east4,RAM,No,78,66,"n2-standard-2 X 2
+n2-standard-4 X 1
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",1.0,1.0,319.33,285.76,-33.56999999999999
+31870,No,2357162,Aoc Redis Prod,1692869,IBM,0013z00002LZXPfAAP,AWS,us-west-1,RAM,No,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,391.28,358.94,-32.339999999999975
+40132,No,2752089,RD SAUDE,2459095,RD,0013z00002j1UAZAA2,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c7i.xlarge X 1
+c6i.xlarge X 1
+","c8g.xlarge X 2
+m7g.large X 1
+",45.0,1.0,324.49,292.47,-32.01999999999998
+34288,No,2450333,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,390.55,358.55,-32.0
+27778,No,2182095,redis-api-telco-main-prd,1828440,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,43,43,"m6i.large X 2
+c6i.xlarge X 1
+","c8g.xlarge X 1
+m7g.large X 2
+",1.0,2.0,289.37,257.37,-32.0
+34337,No,2453195,Hitwicket,2221095,Metasports Media Private Limited(aka Hitwicket),0013z00002tKvKnAAK,GCP,asia-south1,RAM,Yes,142,117,"c4-standard-2 X 2
+n2-highmem-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",6.0,1.0,376.91,345.16,-31.75
+39549,No,2726737,salmon,2284144,Salmon,001N100000BfHctIAF,AWS,ap-southeast-1,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,373.76,342.04,-31.71999999999997
+39555,No,2727101,Lindar,1698871,MrQ,0013z00002tNngfAAC,AWS,eu-west-2,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,375.95,344.67,-31.279999999999973
+37453,No,2654366,socar,1864854,SOCAR lnc.,0013z00002tObfbAAC,AWS,ap-northeast-2,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,366.46,335.32,-31.139999999999986
+37460,No,2654450,socar,1864854,SOCAR lnc.,0013z00002tObfbAAC,AWS,ap-northeast-2,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,366.46,335.32,-31.139999999999986
+35969,No,2559158,Prompt Security,2303790,Prompt Security,001N100000PU33oIAD,AWS,eu-north-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,372.3,341.79,-30.50999999999999
+24532,No,2028136,Stephen,1755912,lemanscorp,001N1000003xughIAA,GCP,us-central1,RAM,No,105,41,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",2.0,1.0,348.37,319.1,-29.269999999999982
+19029,No,1751364,GearLaunch,1199014,GearLaunch,0013z00002LccqUAAR,GCP,us-central1,RAM,Yes,105,41,"n2-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",10.0,1.0,348.37,319.1,-29.269999999999982
+59286,No,3212139,Jefferies,2871665,Jefferies LLC,0013z00002LZb14AAD,AWS,us-east-1,RAM,Yes,93,41,"m7g.large X 1
+m8g.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",2.0,2.0,321.67,292.47,-29.19999999999999
+26722,No,2127380,Tech ,1771527,Wohlig Transformations Pvt. Ltd,0013z00002MfepRAAR,GCP,asia-south1,RAM,Yes,267,214,"n2-standard-2 X 2
+c3-highmem-8 X 1
+","c4-highmem-8 X 1
+c4-standard-2 X 2
+",1.0,1.0,572.35,543.18,-29.170000000000073
+36451,No,2589465,Yonatan,2159477,Investing.com,0013z00002es6vDAAQ,GCP,europe-west4,RAM,Yes,267,214,"n2-standard-2 X 2
+n2-highmem-8 X 1
+","c4-highmem-8 X 1
+c4-standard-2 X 2
+",1.0,1.0,576.99,547.82,-29.16999999999996
+32958,No,2398300,Vertem,2168185,Vertem,0013z00002XSl9jAAD,AWS,us-east-1,RAM,Yes,114,93,"m6i.large X 1
+r4.xlarge X 1
+c7i.xlarge X 1
+","m7i.large X 1
+m4.xlarge X 2
+",1.0,1.0,394.57,365.58,-28.99000000000001
+17524,No,1659322,Chris,1381449,Vonage,0013z00002LZbHIAA1,AWS,eu-west-1,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,344.41,315.45,-28.960000000000036
+36612,No,2598989,Aoc Redis Prod,1692869,IBM,0013z00002LZXPfAAP,AWS,us-east-2,RAM,No,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,350.4,321.67,-28.72999999999996
+36640,No,2601236,Prompt Security,2303790,Prompt Security,001N100000PU33oIAD,AWS,us-east-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,350.4,321.67,-28.72999999999996
+29850,No,2260232,3rd Party Solutions LLC,1801542,3rd Party Solutions,0013z00002YtsweAAB,AWS,us-east-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",1.0,1.0,350.4,321.67,-28.72999999999996
+35771,No,2546249,Alaa,2016396,HyperspaceAI,0013z00002uvls9AAA,AWS,us-east-1,RAM,No,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,350.4,321.67,-28.72999999999996
+27555,No,2167947,Valvoline,1897459,Valvoline,0013z00002LZZg9AAH,AWS,us-east-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m5.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",7.0,1.0,350.4,321.67,-28.72999999999996
+37473,No,2655356,3rd Party Solutions LLC,1801542,3rd Party Solutions,0013z00002YtsweAAB,AWS,us-west-2,RAM,No,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,350.4,321.67,-28.72999999999996
+40793,No,2781724,AutoFi,1175050,AutoFi,001D0000028beswIAA,AWS,us-east-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",2.0,1.0,350.4,321.67,-28.72999999999996
+31748,No,2353068,Zapier Security,2053772,Zapier,0013z00002Lcu1EAAR,AWS,us-east-1,RAM,Yes,93,93,"m6i.xlarge X 2
+m6i.large X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",4.0,2.0,350.4,321.67,-28.72999999999996
+36337,No,2584208,Prompt Security,2303790,Prompt Security,001N100000PU33oIAD,AWS,eu-north-1,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,340.18,311.79,-28.389999999999986
+14709,No,1483190,Project 231525919725,1218558,BLOOMREACH,0013z00002dWHOQAA4,GCP,us-east4,RAM,Yes,47,37,"n2-standard-2 X 3
+","c4-standard-2 X 3
+",2.0,1.0,239.49,212.16,-27.330000000000013
+53478,No,3068496,Bessemer Trust,2712943,"The Bessemer Group, Incorporated",0013z00002LZWANAA5,AWS,us-east-1,RAM,Yes,67,93,"m6i.large X 1
+c7i.xlarge X 1
+m7i.xlarge X 1
+","m7g.large X 1
+m8g.xlarge X 2
+",3.0,1.0,347.56,321.67,-25.889999999999986
+22354,No,1903226,UltimateFishing ,116173,HypGames,0013z00002OrFRHAA3,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",3.0,2.0,318.28,292.47,-25.809999999999945
+37132,No,2635326,Ultimate Pool,844482,HypGames,0013z00002OrFRHAA3,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",5.0,2.0,318.28,292.47,-25.809999999999945
+30880,No,2304021,Bluestem Brands,2051152,Bluestem Brands,001D000002IbccYIAR,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",4.0,2.0,318.28,292.47,-25.809999999999945
+10921,No,1252857,Align Technology Inc,1006910,Align Technology,0013z00002LZVyKAAX,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,318.28,292.47,-25.809999999999945
+36614,No,2599156,Redis,2306742,Dealer-FX,001D000001xjq1bIAA,AWS,us-east-1,RAM,No,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",5.0,2.0,318.28,292.47,-25.809999999999945
+37099,No,2633644,UltimateFishing ,116173,HypGames,0013z00002OrFRHAA3,AWS,us-west-2,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",5.0,2.0,318.28,292.47,-25.809999999999945
+27373,No,2157796,Aurora Solar,1887353,Aurora Solar Inc.,0013z00002Lcct4AAB,AWS,us-east-1,RAM,Yes,41,41,"m6i.large X 1
+c6i.xlarge X 2
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,318.28,292.47,-25.809999999999945
+37641,No,2663392,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,europe-west4,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,498.96,473.6,-25.359999999999957
+40037,No,2748562,Openprovider,2319921,Hosting Concepts,001N100000ZNnIqIAL,GCP,europe-west4,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,498.96,473.6,-25.359999999999957
+38900,No,2700401,Suki.AI,2063777,Suki AI,0013z00002lZAvMAAW,GCP,us-central1,RAM,No,171,189,"c4-standard-4 X 1
+c4-highmem-4 X 1
+n2-standard-4 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",8.0,1.0,476.48,451.4,-25.08000000000004
+21668,No,1866064,Cheq,1586331,Cheq,0013z00002rwC48AAE,GCP,asia-south1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,889.22,865.65,-23.57000000000005
+37125,No,2634594,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,us-east4,RAM,No,142,117,"c3-highmem-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",2.0,1.0,352.88,331.78,-21.100000000000023
+50013,No,2990581,Entain Gaming,2663666,Entain Operations Limited,001D000002C2vRoIAJ,AWS,ap-south-1,RAM,Yes,41,41,"m6i.large X 3
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,221.19,200.18,-21.00999999999999
+50702,No,3004321,ZMPL,2670980,Zepto,0013z00002kxOLOAA2,AWS,ap-south-1,RAM,Yes,41,41,"m6i.large X 3
+","c8g.xlarge X 2
+m7g.large X 1
+",1.0,2.0,221.19,200.18,-21.00999999999999
+13395,No,1397775,Calendly,902497,Calendly,0013z00002LcdUnAAJ,GCP,us-east4,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",7.0,1.0,852.69,832.08,-20.610000000000014
+31461,No,2337800,Fingerprint,2085591,Fingerprint,001N100000EF43sIAD,AWS,us-east-1,RAM,Yes,187,117,"m6i.large X 1
+r4.xlarge X 2
+","m4.xlarge X 3
+",7.0,1.0,458.44,438.0,-20.439999999999998
+42571,No,2842686,Easebuzz,1866042,Easebuzz,0013z00002sijjyAAA,AWS,ap-south-1,RAM,Yes,67,93,"c8g.xlarge X 1
+m7g.large X 4
+","m7g.large X 1
+m8g.xlarge X 2
+",34.0,2.0,249.05,229.9,-19.150000000000006
+10678,No,1238572,Project 934252608994,988479,dm-drogerie markt GmbH + Co. KG,0013z00002LaMXdAAN,GCP,europe-west4,RAM,Yes,142,117,"n2-standard-2 X 2
+n2-highmem-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",1.0,1.0,366.51,348.13,-18.379999999999995
+10616,No,1235471,Project 165619786827,990710,dm-drogerie markt GmbH + Co. KG,0013z00002LaMXdAAN,GCP,europe-west4,RAM,Yes,142,117,"n2-standard-2 X 2
+n2-highmem-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",1.0,1.0,366.51,348.13,-18.379999999999995
+24215,No,2005632,NCBI,1611346,HHS NIH - Nation Center for Biotechnology Information (NCBI),001D0000028bkz7IAA,GCP,us-east4,RAM,No,926,926,"n2-standard-2 X 2
+n2-highmem-32 X 1
+","c4-standard-2 X 2
+n2-highmem-32 X 1
+",1.0,1.0,1882.69,1864.47,-18.220000000000027
+36412,No,2587905,FTMO,1482855,FTMO,0013z00002nDxLRAA0,GCP,us-east4,RAM,Yes,47,37,"n2-standard-2 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 3
+",5.0,1.0,230.38,212.16,-18.22
+15390,No,1524202,Project 1037000696413,1257667,Woolworths Group,0013z00002LbH5DAAV,GCP,australia-southeast1,RAM,Yes,2115,2115,"n2-standard-2 X 1
+n2-highmem-32 X 2
+","n2-highmem-32 X 2
+n4-standard-2 X 1
+",3.0,1.0,4442.75,4424.96,-17.789999999999964
+36557,No,2596099,Flowdesk,1159127,Flowdesk,0013z00002f3RGKAA2,GCP,asia-northeast1,RAM,No,47,41,"n2-standard-2 X 3
+","n4-standard-2 X 3
+",1.0,1.0,272.88,255.15,-17.72999999999999
+35157,No,2506004,EliteCompetitions,1357039,[Personal] bvjebin@gmail.com,0013z00002uNQLjAAO,GCP,europe-west2,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,531.81,514.51,-17.299999999999955
+19336,No,1760290,Project 716048883615,1491629,Huware Srl,0013z00002oytPFAAY,GCP,europe-west2,RAM,No,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,531.81,514.51,-17.299999999999955
+22761,No,1926618,9jaPay UK Ltd,2865458,9japay,001Tl00000cqYY3IAM,GCP,europe-west2,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",2.0,1.0,426.91,409.63,-17.28000000000003
+15889,No,1558139,Bevy Labs Inc.,123873,Startup Grind,0013z00002LZZHGAA5,GCP,us-central1,RAM,Yes,711,552,"c3-highmem-8 X 3
+","c4-highmem-8 X 3
+",6.0,1.0,1159.29,1142.04,-17.25
+49646,No,2983498,Loyalme,2652738,Loyalme,001N100000S32jeIAB,GCP,southamerica-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+n4-standard-2 X 1
+",1.0,1.0,579.89,563.33,-16.559999999999945
+51995,No,3029277,QA Tech,2703843,QA.tech,001N100000bWSn3IAG,GCP,europe-west3,RAM,No,66,66,"c4-standard-4 X 1
+n2-standard-2 X 2
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",1.0,1.0,353.02,337.24,-15.779999999999973
+32580,No,2384092,Ryan,2152637,Pantheon Platform,0013z00002Lcg87AAB,GCP,us-central1,RAM,No,963,769,"n2-standard-2 X 1
+c3-highmem-8 X 2
+n2-highmem-8 X 2
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",2.0,1.0,1609.17,1593.44,-15.730000000000018
+33638,No,2428028,Bank Jasa Jakarta,2123785,Bank Jasa Jakarta,0013z00002w120WAAQ,GCP,asia-southeast2,RAM,Yes,1461,1131,"n2-highmem-16 X 3
+","c4-highmem-16 X 3
+",8.0,2.0,3087.36,3071.79,-15.570000000000164
+61230,No,3254463,Elevate Hospitality GmbH,2809566,ADDITIVE,0013z00002iQOjqAAG,AWS,eu-west-1,RAM,No,39,93,"c8g.xlarge X 3
+","m7g.large X 1
+m8g.xlarge X 2
+",10.0,2.0,373.53,358.55,-14.979999999999961
+41522,No,2811293,Nooks,2505823,Nooks Ai,001N100000WAGZ1IAP,GCP,us-east4,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,466.27,451.4,-14.870000000000005
+40046,No,2748765,Franco,2021138,Gruppo Maggioli,0013z00002LaOE7AAN,GCP,europe-west8,RAM,Yes,989,769,"n2-highmem-16 X 2
+c4-standard-2 X 1
+","c4-highmem-16 X 2
+n4-standard-2 X 1
+",1.0,1.0,1856.23,1843.03,-13.200000000000045
+24570,No,2030155,Brad,1706202,Ricoh Europe,0013z00002yUzPcAAK,GCP,australia-southeast1,RAM,No,75,78,"n2-standard-2 X 2
+n1-standard-4 X 1
+","c3-standard-4 X 1
+n2-standard-2 X 2
+",2.0,1.0,397.98,385.11,-12.870000000000005
+19759,No,1771926,Project 932484044324,1242102,Moonactive,001D00000248M6WIAU,GCP,europe-west1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,929.1,916.32,-12.779999999999973
+12110,No,1320123,Project 821211446028,1068002,Flinks,0013z00002XQDEHAA5,GCP,northamerica-northeast1,RAM,Yes,399,313,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+n2-standard-2 X 1
+",1.0,2.0,929.14,916.46,-12.67999999999995
+27001,No,2138828,Luke,1868399,Kitchen Warehouse Pty Ltd,001N10000021K8PIAU,GCP,australia-southeast1,RAM,Yes,111,111,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c3-standard-4 X 2
+c4-standard-2 X 1
+",2.0,1.0,468.45,456.23,-12.21999999999997
+38747,No,2695581,Ventrilo.ai,2354642,Ventrilo.ai,001N1000008ZmtGIAS,GCP,asia-northeast1,RAM,No,78,78,"n2-standard-2 X 2
+n2-standard-4 X 1
+","n2-standard-4 X 1
+n4-standard-2 X 2
+",1.0,1.0,363.84,352.02,-11.819999999999993
+52371,No,3037859,Project 1024217144558,1318716,DapperLabs,0013z00002gCJMpAAO,GCP,us-west1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,843.77,832.08,-11.68999999999994
+20259,No,1795758,Project 958407507167,1476584,Arpeely,0013z00002OrFETAA3,GCP,us-central1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",4.0,1.0,843.77,832.08,-11.68999999999994
+46527,No,2924379,VHX,10459,Vimeo,0013z00002LZdInAAL,GCP,us-east1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,843.77,832.08,-11.68999999999994
+51126,No,3012147,Project 1024217144558,1318716,DapperLabs,0013z00002gCJMpAAO,GCP,us-west1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,843.77,832.08,-11.68999999999994
+50947,No,3008707,Project 1024217144558,1318716,DapperLabs,0013z00002gCJMpAAO,GCP,us-west1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,843.77,832.08,-11.68999999999994
+49452,No,2980017,Project 958407507167,1476584,Arpeely,0013z00002OrFETAA3,GCP,us-central1,RAM,Yes,489,383,"n2-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,843.77,832.08,-11.68999999999994
+16102,No,1570409,Project 908661419945,1274997,ICICI Bank Ltd,0013z00002LaFErAAN,GCP,asia-south1,RAM,Yes,2337,2337,"c4-highmem-48 X 2
+n2-standard-2 X 1
+","c4-highmem-48 X 2
+c4-standard-2 X 1
+",3.0,1.0,4837.64,4826.05,-11.590000000000146
+17649,No,1669086,Groww,2723235,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,1161,1161,"c4-highmem-24 X 2
+n2-standard-2 X 1
+","c4-highmem-24 X 2
+c4-standard-2 X 1
+",6.0,1.0,2461.4,2449.81,-11.590000000000146
+28122,No,2195897,Groww,2633138,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,1563,1563,"n2-standard-2 X 1
+c4-highmem-32 X 2
+","c4-standard-2 X 1
+c4-highmem-32 X 2
+",16.0,1.0,3253.48,3241.89,-11.590000000000146
+35074,No,2501747,Groww,2633135,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,87,87,"c4-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",3.0,1.0,385.42,373.83,-11.590000000000032
+17226,No,1644586,Project 276630251,1373063,Apna,0013z00002ebbrBAAQ,GCP,asia-south1,RAM,Yes,495,495,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-standard-2 X 1
+n2-highmem-8 X 2
+",1.0,1.0,1004.26,992.67,-11.590000000000032
+30288,No,2279343,Groww,2694817,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south2,RAM,Yes,87,87,"c4-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",3.0,1.0,385.42,373.83,-11.590000000000032
+27651,No,2173395,Groww,2633145,BILLIONBRAINS GARAGE VENTURES PRIVATE LIMITED (Groww),0013z00002RUje6AAD,GCP,asia-south1,RAM,Yes,41,41,"n2-standard-2 X 1
+c4-highcpu-4 X 2
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",1.0,1.0,343.52,331.93,-11.589999999999975
+34933,No,2490720,Art,2250538,KODE Labs,0013z00002qDd7RAAS,GCP,us-east1,RAM,Yes,489,383,"c4-standard-2 X 1
+c3-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",15.0,1.0,843.58,832.08,-11.5
+37128,No,2634597,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,europe-west4,RAM,No,142,117,"c3-highmem-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",2.0,1.0,358.75,348.13,-10.620000000000005
+13260,No,1386572,Project 778853699616,1045073,Broadcom,0013z00002LZVydAAH,GCP,us-east1,RAM,Yes,1185,920,"n2-highmem-8 X 5
+","c4-highmem-8 X 5
+",1.0,1.0,1913.5,1903.4,-10.099999999999909
+13332,No,1393430,Project 1019269485055,1043419,Broadcom,0013z00002LZVydAAH,GCP,us-east1,RAM,Yes,1185,920,"n2-highmem-8 X 5
+","c4-highmem-8 X 5
+",3.0,1.0,1913.5,1903.4,-10.099999999999909
+43639,No,2866730,Charles,2281729,{{Personal}} charles@glanceable.io,001N100000aMS9JIAW,GCP,europe-west4,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,386.96,377.12,-9.839999999999975
+52032,No,3029986,Project 1024217144558,1318716,DapperLabs,0013z00002gCJMpAAO,GCP,us-east4,RAM,Yes,383,383,"c4-highmem-8 X 2
+n2-standard-2 X 1
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,841.19,832.08,-9.110000000000014
+36874,No,2614845,onlinesales.ai,817108,onlinesales.ai,0013z00002OBPxoAAH,GCP,us-east4,RAM,No,189,189,"n2-standard-2 X 1
+c4-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,460.51,451.4,-9.110000000000014
+52126,No,3031505,Project 1024217144558,1318716,DapperLabs,0013z00002gCJMpAAO,GCP,us-east4,RAM,Yes,383,383,"c4-highmem-8 X 2
+n2-standard-2 X 1
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,841.19,832.08,-9.110000000000014
+42161,No,2833322,Hyon,2521001,Rize,001N10000079ZaRIAU,GCP,us-east4,RAM,Yes,47,41,"c3-highcpu-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highcpu-4 X 2
+",1.0,2.0,328.21,319.1,-9.109999999999957
+26958,No,2137729,Project 537315831182,1867292,BANDAI NAMCO Studios Inc.,0013z00002LbSgqAAF,GCP,asia-northeast1,RAM,Yes,489,383,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+n4-standard-2 X 1
+",2.0,1.0,1071.84,1062.85,-8.990000000000009
+24324,No,2013592,Will,1740365,Orby.ai,0013z00002xbjPCAAY,GCP,us-central1,RAM,Yes,144,108,"c3-standard-4 X 3
+","c4-standard-4 X 3
+",5.0,1.0,441.6,432.96,-8.640000000000043
+13879,No,1426382,Project 807908323196,1164736,Bending Spoons S.p.A.,0013z00002VkrQTAAZ,GCP,us-central1,RAM,Yes,144,108,"c3-standard-4 X 3
+","c4-standard-4 X 3
+",7.0,1.0,441.6,432.96,-8.640000000000043
+36474,No,2591048,Belk,1717261,Belk,0013z00002KMVCMAA5,GCP,us-east1,RAM,Yes,989,769,"n2-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",2.0,1.0,1601.69,1593.44,-8.25
+28813,No,2222673,Niantic,1488787,"Niantic, Inc.",0013z00002LZb8tAAD,GCP,us-central1,RAM,Yes,989,769,"n2-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",1.0,1.0,1601.69,1593.44,-8.25
+29420,No,2245972,Redis,1985859,Redis Labs (Testdummy) - DO NOT USE!!!,0013z00002KMdEUAA1,GCP,us-central1,RAM,Yes,989,769,"n2-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",1.0,1.0,1601.69,1593.44,-8.25
+33340,No,2414322,ConverseNow,1931227,ConverseNow.AI,0013z000030PbGCAA0,GCP,us-central1,RAM,No,989,769,"n2-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",1.0,1.0,1601.69,1593.44,-8.25
+21085,No,1836826,Meng,1559743,Loblaw Companies Limited,0013z00002LaHovAAF,GCP,us-east1,RAM,Yes,989,769,"n2-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",4.0,1.0,1601.69,1593.44,-8.25
+15856,No,1557017,Project 268898334539,1266680,NCSOFT,0013z00002LbT9VAAV,GCP,europe-west3,RAM,Yes,111,93,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highcpu-8 X 2
+",1.0,1.0,677.57,669.68,-7.8900000000001
+33637,No,2428020,Bank Jasa Jakarta,2123785,Bank Jasa Jakarta,0013z00002w120WAAQ,GCP,asia-southeast2,RAM,Yes,711,552,"n2-highmem-8 X 3
+","c4-highmem-8 X 3
+",4.0,2.0,1543.68,1535.88,-7.7999999999999545
+52508,No,3040834,actuar,2294741,Actuar,0013z00002mT2caAAC,GCP,southamerica-east1,RAM,Yes,214,214,"c4-highmem-8 X 1
+n2-standard-2 X 2
+","c4-highmem-8 X 1
+c4-standard-2 X 1
+n4-standard-2 X 1
+",1.0,1.0,829.33,821.59,-7.740000000000009
+60219,No,3233224,Licencias,2832849,OSDE,0013z00002qs9ULAAY,GCP,southamerica-east1,RAM,Yes,43,43,"n2-standard-2 X 2
+c4-highcpu-4 X 1
+","c4-standard-2 X 1
+c4-highcpu-4 X 1
+n4-standard-2 X 1
+",1.0,2.0,422.3,414.56,-7.740000000000009
+45080,No,2898235,Nitin,2205713,RYDE,0013z00002qAwrSAAS,GCP,asia-southeast1,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,564.2,556.87,-7.330000000000041
+22328,No,1901070,7solutions,2354001,7solutions,0013z00002uwhL0AAI,GCP,asia-southeast1,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,564.2,556.87,-7.330000000000041
+31868,No,2357119,Aocredisgcpprod FID,1880496,IBM Aspera,001D00000248EWRIA2,GCP,us-west2,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,549.38,542.3,-7.080000000000041
+20826,No,1827242,Project 487755798805,1232313,COLOPL,0013z00002OroXnAAJ,GCP,asia-northeast1,RAM,Yes,142,117,"n2-standard-2 X 2
+n2-highmem-4 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 1
+n4-standard-2 X 1
+",3.0,1.0,427.14,420.33,-6.810000000000002
+24300,No,2010856,Yext GCP,1231007,Yext,0013z00002LZXddAAH,GCP,europe-west1,RAM,Yes,989,769,"n2-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",1.0,1.0,1761.06,1754.78,-6.279999999999973
+13262,No,1386603,Project 778853699616,1045073,Broadcom,0013z00002LZVydAAH,GCP,europe-west1,RAM,Yes,989,769,"n2-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+c4-standard-2 X 1
+",1.0,1.0,1761.06,1754.78,-6.279999999999973
+34187,No,2444881,Project 230342691155,1811261,"Baidu, Inc.",0013z00002UbHpDAAV,GCP,asia-northeast1,RAM,Yes,47,37,"n2-standard-2 X 3
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",1.0,1.0,272.88,266.71,-6.170000000000016
+36618,No,2599715,DBDOYC Inc.,2327844,Angkas,001N100000BWnLpIAL,GCP,asia-southeast1,RAM,Yes,79,117,"c3-highcpu-4 X 1
+c4-standard-2 X 1
+n2-standard-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",25.0,1.0,415.43,409.31,-6.1200000000000045
+19442,No,1763094,Project 405031387159,1183173,"Big Fish Games, Inc.",0013z00002LZXLrAAP,GCP,us-central1,RAM,Yes,711,552,"n2-highmem-8 X 3
+","c4-highmem-8 X 3
+",3.0,1.0,1148.1,1142.04,-6.059999999999945
+45050,No,2897603,Fizz Social,2423961,Fizz,001N100000DJv58IAD,GCP,us-central1,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,457.35,451.4,-5.9500000000000455
+47633,No,2944432,Builder.io,567301,Builder.io,0013z00002OrFJ0AAN,GCP,us-central1,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,457.35,451.4,-5.9500000000000455
+50389,No,2998136,Project 393048699992,2687602,"Inovonics, Inc",0013z00002LcsPzAAJ,GCP,us-central1,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,457.35,451.4,-5.9500000000000455
+49967,No,2989591,Project 937791114771,2682875,"Inovonics, Inc",0013z00002LcsPzAAJ,GCP,us-central1,RAM,Yes,239,189,"c3-highmem-4 X 2
+n2-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,457.35,451.4,-5.9500000000000455
+46526,No,2924365,VHX,10459,Vimeo,0013z00002LZdInAAL,GCP,us-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+50077,No,2991657,goes-telemedicina,2423489,{{Personal}} wilber.vasquez@goes.gob.sv,001N100000aMVqMIAW,GCP,us-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+43380,No,2860443,goes-telemedicina,2423489,{{Personal}} wilber.vasquez@goes.gob.sv,001N100000aMVqMIAW,GCP,us-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+43855,No,2871407,Lahzo,2057692,Lahzo,001N100000AuBO2IAN,GCP,us-central1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",3.0,2.0,365.31,359.36,-5.949999999999989
+32271,No,2374627,Warmly,1093764,Warmly,0013z00002tNgsxAAC,GCP,us-central1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+41762,No,2820668,goes-telemedicina,2423489,{{Personal}} wilber.vasquez@goes.gob.sv,001N100000aMVqMIAW,GCP,us-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+42373,No,2837932,goes-telemedicina,2423489,{{Personal}} wilber.vasquez@goes.gob.sv,001N100000aMVqMIAW,GCP,us-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+47197,No,2936568,goes-telemedicina,2423489,{{Personal}} wilber.vasquez@goes.gob.sv,001N100000aMVqMIAW,GCP,us-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+35649,No,2532436,Dialpad Inc,1934125,Dialpad,0013z00002LZYqlAAH,GCP,us-central1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+20748,No,1821442,Project 446481362102,1495620,Arta Finance,0013z00002oytTqAAI,GCP,us-central1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+42716,No,2846086,Garrett,2536919,KovaaK Games,001N100000WMi02IAD,GCP,us-central1,RAM,No,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+43374,No,2860187,goes-telemedicina,2423489,{{Personal}} wilber.vasquez@goes.gob.sv,001N100000aMVqMIAW,GCP,us-east1,RAM,Yes,111,87,"c3-standard-4 X 2
+n2-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",1.0,1.0,365.31,359.36,-5.949999999999989
+14880,No,1497580,NaN,2918262,COLOPL,0013z00002OroXnAAJ,GCP,asia-northeast1,RAM,Yes,37,37,"n2-standard-2 X 1
+c4-standard-2 X 2
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",5.0,1.0,272.62,266.71,-5.910000000000025
+38014,No,2679600,motionpicture,369469,Motionpicture Japan,0013z00002OrFXWAA3,GCP,asia-northeast1,RAM,Yes,111,93,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-highcpu-8 X 2
+n4-standard-2 X 1
+",1.0,1.0,728.92,723.01,-5.909999999999968
+40269,No,2758420,motionpicture,369469,Motionpicture Japan,0013z00002OrFXWAA3,GCP,asia-northeast1,RAM,Yes,111,93,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-highcpu-8 X 2
+n4-standard-2 X 1
+",1.0,1.0,728.92,723.01,-5.909999999999968
+38112,No,2683261,motionpicture,369469,Motionpicture Japan,0013z00002OrFXWAA3,GCP,asia-northeast1,RAM,Yes,111,93,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-highcpu-8 X 2
+n4-standard-2 X 1
+",1.0,1.0,728.92,723.01,-5.909999999999968
+34487,No,2462313,Project 1036055379382,1360905,COLOPL,0013z00002OroXnAAJ,GCP,asia-northeast1,RAM,Yes,78,69,"c3-highcpu-8 X 1
+n2-standard-2 X 1
+c4-standard-2 X 1
+","c4-standard-2 X 1
+c4-highcpu-8 X 1
+n4-standard-2 X 1
+",2.0,2.0,500.77,494.86,-5.909999999999968
+54692,No,3104705,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,189,189,"n2-standard-2 X 1
+c4-highmem-4 X 2
+","c4-highmem-4 X 2
+n4-standard-2 X 1
+",1.0,1.0,579.86,573.95,-5.909999999999968
+40270,No,2758423,motionpicture,369469,Motionpicture Japan,0013z00002OrFXWAA3,GCP,asia-northeast1,RAM,Yes,111,93,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-highcpu-8 X 2
+n4-standard-2 X 1
+",1.0,1.0,728.92,723.01,-5.909999999999968
+39896,No,2742442,motionpicture,369469,Motionpicture Japan,0013z00002OrFXWAA3,GCP,asia-northeast1,RAM,Yes,111,93,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-highcpu-8 X 2
+n4-standard-2 X 1
+",1.0,1.0,728.92,723.01,-5.909999999999968
+25208,No,2056695,production,135711,"PLAID, Inc.",0013z00002OrFcWAAV,GCP,asia-northeast1,RAM,Yes,189,189,"n2-standard-2 X 1
+c4-highmem-4 X 2
+","c4-highmem-4 X 2
+n4-standard-2 X 1
+",1.0,1.0,579.86,573.95,-5.909999999999968
+36558,No,2596122,Flowdesk,1159127,Flowdesk,0013z00002f3RGKAA2,GCP,asia-northeast1,RAM,Yes,111,93,"c3-highcpu-8 X 2
+n2-standard-2 X 1
+","c4-highcpu-8 X 2
+n4-standard-2 X 1
+",1.0,1.0,728.92,723.01,-5.909999999999968
+58352,No,3188121,SINGCOLOR .Inc,1668651,SINGCOLOR .Inc,0013z00002uvIUpAAM,GCP,asia-northeast1,RAM,Yes,769,769,"c4-highmem-16 X 2
+n2-standard-2 X 1
+","c4-highmem-16 X 2
+n4-standard-2 X 1
+",1.0,1.0,2046.54,2040.63,-5.9099999999998545
+29315,No,2242237,Mike,1981914,BioIntelliSense,0013z00002eJx5hAAC,GCP,us-central1,RAM,Yes,239,189,"c3-highmem-4 X 2
+c4-standard-2 X 1
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",10.0,1.0,457.16,451.4,-5.760000000000048
+41887,No,2825202,Vosita,1203137,Microwize,0013z00002gCNVMAA4,GCP,us-central1,RAM,Yes,111,87,"c3-standard-4 X 2
+c4-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",7.0,1.0,365.12,359.36,-5.759999999999991
+29772,No,2256967,Mike,1981914,BioIntelliSense,0013z00002eJx5hAAC,GCP,us-central1,RAM,Yes,111,87,"c3-standard-4 X 2
+c4-standard-2 X 1
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",39.0,1.0,365.12,359.36,-5.759999999999991
+36721,No,2605396,Dario,2332160,[Personal] dario.castagna72@gmail.com,001N100000QqbPcIAJ,GCP,europe-west8,RAM,Yes,47,37,"n2-standard-2 X 3
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",1.0,1.0,246.63,240.89,-5.740000000000009
+32990,No,2400132,Andrew,2146955,Chalk,001N1000004jdCcIAI,GCP,us-east4,RAM,No,46,69,"n2-standard-2 X 2
+n2-highcpu-8 X 1
+","c4-standard-2 X 2
+c4-highcpu-8 X 1
+",1.0,1.0,395.42,389.82,-5.600000000000023
+58116,No,3182600,Victor,2850768,ESTYL S.R.L. STARTUP INNOVATIVA,001Tl00000bz2lxIAA,GCP,europe-west8,RAM,Yes,37,37,"n2-standard-2 X 1
+c4-standard-2 X 2
+","c4-standard-2 X 2
+n4-standard-2 X 1
+",1.0,1.0,246.27,240.89,-5.380000000000024
+36578,No,2596667,LBCT,2315914,LONG BEACH CONTAINER TERMINAL INC.,001N1000009zBEOIA2,GCP,us-west2,RAM,No,517,407,"n2-highmem-16 X 1
+n2-standard-2 X 2
+","c4-highmem-16 X 1
+c4-standard-2 X 2
+",1.0,1.0,1089.42,1084.59,-4.830000000000155
+36554,No,2595796,LBCT,2315914,LONG BEACH CONTAINER TERMINAL INC.,001N1000009zBEOIA2,GCP,us-west2,RAM,No,517,407,"n2-highmem-16 X 1
+n2-standard-2 X 2
+","c4-highmem-16 X 1
+c4-standard-2 X 2
+",1.0,1.0,1089.42,1084.59,-4.830000000000155
+46228,No,2919644,Kore GCP,1980190,Kore AI,0013z00002yW29XAAS,GCP,me-central2,RAM,Yes,687,537,"c3-highmem-4 X 5
+c3d-highmem-4 X 1
+n2-standard-2 X 1
+","n2-standard-2 X 1
+c4-highmem-4 X 6
+",5.0,1.0,1944.67,1940.14,-4.529999999999973
+20330,No,1799734,Project 756726876924,1508044,Paramount Global,0013z00002LZVJkAAP,GCP,us-central1,RAM,Yes,489,383,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,836.31,832.08,-4.2299999999999045
+29619,No,2251788,Project 88145559909,1986656,Ulta Beauty,0013z00002LZaqGAAT,GCP,us-central1,RAM,Yes,489,383,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,836.31,832.08,-4.2299999999999045
+13283,No,1387784,Project 152115272089,1128457,Pocket Gems,0013z00002LZbAvAAL,GCP,us-central1,RAM,Yes,489,383,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,836.31,832.08,-4.2299999999999045
+31022,No,2312541,Mongoose,1691162,Mina Labs,0013z00002qtSoqAAE,GCP,us-west1,RAM,Yes,489,383,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",1.0,1.0,836.31,832.08,-4.2299999999999045
+19267,No,1759079,Pushnews,2620421,Pushnews,0013z00002njaBbAAI,GCP,us-central1,RAM,Yes,489,383,"n2-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",4.0,1.0,836.31,832.08,-4.2299999999999045
+21662,No,1865462,Lasse,1532927,Alloy.ai,0013z00002LcqdJAAR,GCP,us-central1,RAM,Yes,489,383,"c4-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",2.0,1.0,836.12,832.08,-4.039999999999964
+34992,No,2495484,Swayable,2203338,Swayable,0013z00002LcpyDAAR,GCP,us-central1,RAM,Yes,489,383,"c4-standard-2 X 1
+n2-highmem-8 X 2
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",2.0,1.0,836.12,832.08,-4.039999999999964
+37045,No,2629388,Peter,1328544,Lokker,0013z00002jiRFQAA2,GCP,us-east1,RAM,Yes,463,383,"c4-standard-2 X 1
+n2-highmem-4 X 4
+","c4-highmem-8 X 2
+c4-standard-2 X 1
+",4.0,1.0,836.12,832.08,-4.039999999999964
+37127,No,2634596,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,asia-southeast1,RAM,No,142,117,"c3-highmem-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",2.0,1.0,413.32,409.31,-4.009999999999991
+47501,No,2942069,MIXI Inc.,2087684,mixi,0013z00002ZAganAAD,GCP,asia-northeast1,RAM,No,78,66,"c3-standard-4 X 1
+n2-standard-2 X 2
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",1.0,1.0,370.96,367.01,-3.9499999999999886
+24771,No,2038299,Jago,1757921,PT Bank Jago Tbk,0013z00002WiWz9AAF,GCP,asia-southeast2,RAM,Yes,336,261,"n2-highmem-4 X 3
+","c4-highmem-4 X 3
+",50.0,2.0,771.84,767.94,-3.8999999999999773
+41268,No,2800578,urlbox,2463,urlbox,0013z00002OrFoJAAV,GCP,us-central1,RAM,Yes,142,117,"c3-highmem-4 X 1
+n2-standard-2 X 2
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",1.0,1.0,335.04,331.78,-3.2600000000000477
+42224,No,2834755,goes-telemedicina,2423489,{{Personal}} wilber.vasquez@goes.gob.sv,001N100000aMVqMIAW,GCP,us-east1,RAM,Yes,78,66,"c3-standard-4 X 1
+n2-standard-2 X 2
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",1.0,1.0,289.02,285.76,-3.259999999999991
+44024,No,2875953,Suki.AI,2063777,Suki AI,0013z00002lZAvMAAW,GCP,us-west1,RAM,No,78,66,"c3-standard-4 X 1
+n2-standard-2 X 2
+","c4-standard-4 X 1
+c4-standard-2 X 2
+",7.0,2.0,289.02,285.76,-3.259999999999991
+32579,No,2384054,Kieron,2151547,Crisp Thinking,0013z00002MmYLlAAN,GCP,us-east1,RAM,No,336,261,"n2-highmem-4 X 3
+","c4-highmem-4 X 3
+",2.0,1.0,574.05,571.02,-3.0299999999999727
+35262,No,2513761,Mobasher,1796378,Mobasher,0013z00002z9DfeAAE,GCP,me-central2,RAM,Yes,239,189,"c4-standard-2 X 1
+n2-highmem-4 X 2
+","n2-standard-2 X 1
+c4-highmem-4 X 2
+",4.0,1.0,725.28,722.34,-2.939999999999941
+37640,No,2663391,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,asia-east2,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","n2-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,634.57,631.65,-2.9200000000000728
+33636,No,2428007,Bank Jasa Jakarta,2123785,Bank Jasa Jakarta,0013z00002w120WAAQ,GCP,asia-southeast2,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,609.91,607.06,-2.8500000000000227
+37639,No,2663390,Airwallex-GCP-RedisEnterprise,2159130,Airwallex,0013z00002pmznbAAA,GCP,asia-southeast1,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,559.58,556.87,-2.7100000000000364
+22391,No,1905054,Webmaster,1583058,Manash Lifestyle Private Limited (Purplle),0013z00002NPwwRAAT,GCP,asia-east1,RAM,Yes,239,189,"c4-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",31.0,2.0,525.02,522.56,-2.4600000000000364
+34655,No,2473872,Andrew,2146955,Chalk,001N1000004jdCcIAI,GCP,us-central1,RAM,No,267,214,"n2-standard-2 X 2
+n2-highmem-8 X 1
+","c4-highmem-8 X 1
+c4-standard-2 X 2
+",1.0,1.0,524.52,522.12,-2.3999999999999773
+17077,No,1632107,ON24,1289984,"ON24, Inc",0013z00002LZYgGAAX,GCP,europe-west4,RAM,Yes,105,87,"c4-standard-2 X 1
+n1-standard-4 X 2
+","c4-standard-4 X 2
+c4-standard-2 X 1
+",6.0,1.0,379.5,377.12,-2.3799999999999955
+25739,No,2080697,Adewale,1731139,PesaPeer,0013z00002pkqU7AAI,GCP,us-east1,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,453.61,451.4,-2.2100000000000364
+12012,No,1315710,Project 314999241178,991792,Broadcom,0013z00002LZVydAAH,GCP,us-east1,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,453.61,451.4,-2.2100000000000364
+39518,No,2725371,Ulta Beauty Inc. - BELLA Stress,2923836,Ulta Beauty,0013z00002LZaqGAAT,GCP,us-central1,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,453.61,451.4,-2.2100000000000364
+27482,No,2162942,Deep Sentinel,504712,Deep Sentinel,001D000002DaBSNIA3,GCP,us-central1,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",3.0,1.0,453.61,451.4,-2.2100000000000364
+40027,No,2747939,Project 79457555808,2457828,Ulta Beauty,0013z00002LZaqGAAT,GCP,us-central1,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",1.0,1.0,453.61,451.4,-2.2100000000000364
+20010,No,1782365,Project 343622760017,1512811,Phished,0013z00002l0cNkAAI,GCP,europe-west1,RAM,Yes,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",2.0,1.0,498.76,497.1,-1.6599999999999682
+24893,No,2041635,Project 743196477738,1242017,Moonactive,001D00000248M6WIAU,GCP,europe-west1,RAM,No,239,189,"n2-standard-2 X 1
+n2-highmem-4 X 2
+","c4-standard-2 X 1
+c4-highmem-4 X 2
+",5.0,1.0,498.76,497.1,-1.6599999999999682
+23734,No,1977749,Broadly,1704334,Broadly,0013z00002Lcm1SAAR,GCP,us-east1,RAM,No,142,117,"n2-standard-2 X 2
+n2-highmem-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",5.0,1.0,333.17,331.78,-1.3900000000000432
+14323,No,1452206,Project 269627060211,1176074,iHerb,001D0000028bzyEIAQ,GCP,us-central1,RAM,Yes,142,117,"n2-standard-2 X 2
+n2-highmem-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",1.0,1.0,333.17,331.78,-1.3900000000000432
+34178,No,2444718,Project 230342691155,1811261,"Baidu, Inc.",0013z00002UbHpDAAV,GCP,us-central1,RAM,No,142,117,"n2-standard-2 X 2
+n2-highmem-4 X 1
+","c4-standard-2 X 2
+c4-highmem-4 X 1
+",1.0,1.0,333.17,331.78,-1.3900000000000432
